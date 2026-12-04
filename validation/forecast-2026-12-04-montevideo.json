@@ -1,0 +1,148 @@
+{
+  "capturedAt": "2026-12-04T17:55:03.366Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Montevideo",
+    "lat": -34.912,
+    "lon": -56.137
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-04",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~12 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 12,
+        "gustPeakKt": 19,
+        "windDirDominant": 295,
+        "precipTotalMm": 0,
+        "visibilityMinM": 48240
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 13,
+        "windDirDominant": 125,
+        "precipTotalMm": 0,
+        "visibilityMinM": 40480
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 14,
+        "windDirDominant": 77,
+        "precipTotalMm": 1.6,
+        "visibilityMinM": 8560
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~13 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 13,
+        "gustPeakKt": 22,
+        "windDirDominant": 185,
+        "precipTotalMm": 0,
+        "visibilityMinM": 27200
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 17,
+        "windDirDominant": 79,
+        "precipTotalMm": 0,
+        "visibilityMinM": 19060
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~9 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 17,
+        "windDirDominant": 64,
+        "precipTotalMm": 0.5,
+        "visibilityMinM": 33580
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (2.1 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 13,
+        "gustPeakKt": 24,
+        "windDirDominant": 175,
+        "precipTotalMm": 2.1,
+        "visibilityMinM": 33340
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-07T09:00",
+      "endsAt": "2026-12-08T02:00",
+      "durationH": 18,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-07",
+          "hours": 15,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 12,
+      "source": "nivel",
+      "peakLevelM": 0.56
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-09T21:00",
+      "endsAt": "2026-12-10T03:00",
+      "durationH": 7,
+      "severity": 1,
+      "minVisibilityM": 2040
+    }
+  ]
+}

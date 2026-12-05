@@ -1,0 +1,174 @@
+{
+  "capturedAt": "2026-12-05T17:55:55.091Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Carmelo",
+    "lat": -33.997,
+    "lon": -58.293
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-05",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 12,
+        "windDirDominant": 343,
+        "precipTotalMm": 0,
+        "visibilityMinM": 48460
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 9,
+        "windDirDominant": 333,
+        "precipTotalMm": 0,
+        "visibilityMinM": 44380
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 16,
+        "windDirDominant": 170,
+        "precipTotalMm": 0.2,
+        "visibilityMinM": 11600
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 12,
+        "windDirDominant": 138,
+        "precipTotalMm": 0.1,
+        "visibilityMinM": 8840
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (12.6 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 18,
+        "windDirDominant": 324,
+        "precipTotalMm": 12.6,
+        "visibilityMinM": 3480
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 12,
+        "windDirDominant": 236,
+        "precipTotalMm": 0,
+        "visibilityMinM": 29700
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 11,
+        "windDirDominant": 160,
+        "precipTotalMm": 0.6,
+        "visibilityMinM": 5440
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-07T16:00",
+      "endsAt": "2026-12-08T15:00",
+      "durationH": 24,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-07",
+          "hours": 8,
+          "severity": 2
+        },
+        {
+          "date": "2026-12-08",
+          "hours": 16,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 7,
+      "source": "nivel",
+      "peakLevelM": 0.7
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-06T22:00",
+      "endsAt": "2026-12-06T22:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3720
+    },
+    {
+      "startsAt": "2026-12-07T01:00",
+      "endsAt": "2026-12-07T03:00",
+      "durationH": 3,
+      "severity": 2,
+      "minVisibilityM": 320
+    },
+    {
+      "startsAt": "2026-12-09T03:00",
+      "endsAt": "2026-12-09T03:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3540
+    },
+    {
+      "startsAt": "2026-12-09T09:00",
+      "endsAt": "2026-12-09T09:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3480
+    }
+  ]
+}

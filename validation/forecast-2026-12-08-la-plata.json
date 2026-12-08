@@ -1,0 +1,187 @@
+{
+  "capturedAt": "2026-12-08T21:19:32.848Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "La Plata",
+    "lat": -34.8399,
+    "lon": -57.9234
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-08",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 19,
+        "windDirDominant": 41,
+        "precipTotalMm": 0,
+        "visibilityMinM": 43100
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (7.5 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 21,
+        "windDirDominant": 82,
+        "precipTotalMm": 7.5,
+        "visibilityMinM": 2040
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas peligrosas (33 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 11,
+        "gustPeakKt": 33,
+        "windDirDominant": 228,
+        "precipTotalMm": 0.3,
+        "visibilityMinM": 8460
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~8 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 21,
+        "windDirDominant": 76,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42760
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~8 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 23,
+        "windDirDominant": 67,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42680
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 23,
+        "windDirDominant": 64,
+        "precipTotalMm": 1.2,
+        "visibilityMinM": 24120
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (19.8 mm)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 17,
+        "windDirDominant": 145,
+        "precipTotalMm": 19.8,
+        "visibilityMinM": 3400
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-08T00:00",
+      "endsAt": "2026-12-08T15:00",
+      "durationH": 16,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-08",
+          "hours": 16,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 7,
+      "source": "nivel",
+      "peakLevelM": 0.81
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-14T16:00",
+      "endsAt": "2026-12-14T23:00",
+      "durationH": 8,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "hours": 8,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 5,
+      "source": "nivel",
+      "peakLevelM": 0.65
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-09T14:00",
+      "endsAt": "2026-12-09T14:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 2600
+    },
+    {
+      "startsAt": "2026-12-09T18:00",
+      "endsAt": "2026-12-09T21:00",
+      "durationH": 4,
+      "severity": 1,
+      "minVisibilityM": 1700
+    },
+    {
+      "startsAt": "2026-12-14T06:00",
+      "endsAt": "2026-12-14T06:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 2100
+    },
+    {
+      "startsAt": "2026-12-14T17:00",
+      "endsAt": "2026-12-14T21:00",
+      "durationH": 5,
+      "severity": 1,
+      "minVisibilityM": 2900
+    }
+  ]
+}

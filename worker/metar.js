@@ -14,6 +14,11 @@
 const UPSTREAM = 'https://aviationweather.gov/api/data/metar';
 // Todas las estaciones, ~12 días, hora por hora. URL fija: el Worker no acepta
 // parámetros para esta ruta, así que no sirve para pedir otra cosa al SHN.
+// OJO (dic/2026): el SHN rediseñó su sitio y retiró este CSV — hoy 301 → HTML, así
+// que `/shn/alturas` devuelve basura y la app cae sola al INA. Se deja porque no
+// rompe nada; para revivirlo hay que migrar al endpoint nuevo api.shn.gob.ar, que
+// está detrás de un anti-bot (rechaza headers sueltos). Ver scripts/nivel-eval.mjs,
+// que ya cae al INA.
 const SHN_CSV = 'https://www.hidro.gov.ar/oceanografia/AlturasHorarias.asp?export=csv';
 // El mareógrafo mide a los :45 y el SHN publica minutos después: 5 min de caché
 // en el borde alcanzan para no martillar al SHN sin atrasar el dato.

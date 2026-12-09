@@ -13,12 +13,16 @@ import { TIMEZONE } from '@/lib/profile/defaults';
  * Nivel de agua observado de la estación más cercana al lugar activo (ver
  * `src/lib/config/inaStations.ts`).
  *
- * Fuente principal: el CSV de alturas horarias del SHN, vía el Worker propio
- * (el SHN no trae CORS). Son los mismos mareógrafos que republica el INA, pero
- * el SHN los publica minutos después de medir y el INA con 1 a 2 h de atraso:
- * con la marea moviéndose 5–8 cm/h, esa diferencia se ve en el número.
- * Respaldo: la API "a5" del INA — Sistema de Alerta Hidrológico, serie de
+ * Fuente: la API "a5" del INA — Sistema de Alerta Hidrológico, serie de
  * "Altura hidrométrica" (metros).
+ *
+ * Antes la fuente principal era el CSV de alturas horarias del SHN, vía el
+ * Worker propio (mismos mareógrafos, pero el SHN publicaba minutos después de
+ * medir y el INA con 1–2 h de atraso). En dic/2026 el SHN rediseñó su sitio y
+ * retiró ese CSV (la URL del Worker quedó muerta → `parseShnCsv` saca 0 filas →
+ * se cae al INA siempre). El intento al SHN se conserva por si se migra al
+ * endpoint nuevo (`api.shn.gob.ar`, hoy detrás de un anti-bot); mientras tanto
+ * la app corre efectivamente sobre el INA.
  *
  * Con NEXT_PUBLIC_USE_MOCKS=true (dev/CI) o sin estación, devuelve el ejemplo.
  */

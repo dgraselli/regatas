@@ -121,13 +121,31 @@ function parseShnCsvAll(csv) {
   return out;
 }
 
-async function capture() {
+/** Días recientes que se rellenan desde el INA si el SHN no responde. */
+const INA_FALLBACK_DAYS = 12;
+
+async function captureShn() {
   const res = await fetchRetry(SHN_CSV, { label: 'SHN' });
   if (!res.ok) throw new Error(`SHN HTTP ${res.status}`);
   const csv = new TextDecoder('latin1').decode(await res.arrayBuffer());
   const rows = parseShnCsvAll(csv);
   if (!rows.length) throw new Error('SHN: el CSV no trajo datos (¿cambió el formato?)');
   await appendNew(rows, 'SHN');
+}
+
+async function capture() {
+  try {
+    await captureShn();
+  } catch (e) {
+    // El SHN rediseñó su sitio en dic/2026 y retiró el CSV de AlturasHorarias; la
+    // captura diaria no debe caerse por eso. El INA republica los mismos
+    // mareógrafos (con 1-2 h de atraso, irrelevante para la serie histórica) y es
+    // una API abierta sin el 403 de la nueva api.shn.gob.ar. appendNew deduplica,
+    // así que solapar los últimos días es inofensivo.
+    console.warn(`SHN no disponible (${e.message}); se usa el INA como respaldo.`);
+    const from = new Date(Date.now() - INA_FALLBACK_DAYS * 86400_000).toISOString().slice(0, 10);
+    await backfill(from);
+  }
 }
 
 async function backfill(from = '2026-06-20') {

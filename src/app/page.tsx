@@ -6,6 +6,7 @@ import { useNowInTz } from '@/lib/hooks/useNow';
 import { useWaterLevel } from '@/lib/hooks/useWaterLevel';
 import { useWaterAlerts } from '@/lib/hooks/useWaterAlerts';
 import { useMetarObservation } from '@/lib/hooks/useMetarObservation';
+import { useCarpStation } from '@/lib/hooks/useCarpStation';
 import { Onboarding } from '@/components/common/Onboarding';
 import { useProfile } from '@/lib/profile/ProfileContext';
 import { ForecastStrip } from '@/components/dashboard/ForecastStrip';
@@ -14,6 +15,7 @@ import { HourlyWaveChart } from '@/components/dashboard/HourlyWaveChart';
 import { TrafficLight } from '@/components/dashboard/TrafficLight';
 import { TideSummary } from '@/components/dashboard/TideSummary';
 import { MetarObservation } from '@/components/dashboard/MetarObservation';
+import { CarpObservation } from '@/components/dashboard/CarpObservation';
 import { MetodologiaPanel } from '@/components/dashboard/MetodologiaPanel';
 import { LocationPicker } from '@/components/common/LocationPicker';
 import { LocateButton } from '@/components/common/LocateButton';
@@ -35,6 +37,8 @@ export default function DashboardPage() {
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
   const water = useWaterLevel(activeLocation);
   const metar = useMetarObservation(activeLocation);
+  const [carpStation, setCarpStation] = useState('norden');
+  const carp = useCarpStation(carpStation);
   const { data, isLoading, isError, isFetching, error, refetch } = useForecast(
     activeLocation,
     profile.caution,
@@ -156,6 +160,17 @@ export default function DashboardPage() {
               visibilidad mínima) y en /alertas; acá solo va la visibilidad
               OBSERVADA (METAR), que es dato medido y sí importa para el hoy. */}
           {metar.data && <MetarObservation status={metar.data} caution={profile.caution} />}
+
+          {/* Viento y marea OBSERVADOS de la CARP (Norden en medio del río + los
+              puertos de la costa NE): dato medido "de ahora", referencia regional,
+              con selector de estación. No entra al semáforo. */}
+          {carp.data && (
+            <CarpObservation
+              status={carp.data}
+              station={carpStation}
+              onStationChange={setCarpStation}
+            />
+          )}
 
           {/* Todos los días del pronóstico guardado ya pasaron: avisar en vez de
               mostrar un panel vacío sin explicación. */}

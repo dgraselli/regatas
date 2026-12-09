@@ -176,6 +176,46 @@ export function mockMetar(icao: string): MetarRaw[] {
   ];
 }
 
+/**
+ * Telemetría de ejemplo de una estación de la CARP, con la forma que devuelve el Worker
+ * `/carp/<key>`: marea y viento OBSERVADOS "de ahora" + serie de marea. Hora en UTC-3
+ * "naive" (como el dato real). Viento flojo del N, marea media subiendo.
+ */
+const CARP_LABELS: Record<string, string> = {
+  norden: 'Norden',
+  colonia: 'Colonia',
+  carmelo: 'Carmelo',
+  conchillas: 'Conchillas',
+};
+
+export function mockCarpStation(key: string) {
+  // Reloj de pared en UTC-3 (hora del Río de la Plata), como string "naive".
+  const utc3 = new Date(Date.now() - 3 * 3600_000);
+  const naive = (shiftMin = 0) => {
+    const d = new Date(utc3.getTime() + shiftMin * 60_000);
+    return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())} ${pad(
+      d.getUTCHours(),
+    )}:${pad(d.getUTCMinutes())}:00`;
+  };
+  const series: [number, number][] = Array.from({ length: 24 }, (_, i) => {
+    const t = utc3.getTime() + (i - 23) * 15 * 60_000;
+    const m = 0.55 + Math.sin(i / 4) * 0.25;
+    return [t, Math.round(m * 1000) / 1000];
+  });
+  return {
+    station: CARP_LABELS[key] ?? key,
+    sourceName: 'ejemplo',
+    tz: 'UTC-3',
+    tide: {
+      latest: { time: naive(0), heightM: series[series.length - 1][1], source: 'Colonia' },
+      series,
+    },
+    wind: {
+      latest: { time: naive(-18), speedKt: 7.4, gustKt: 11.2, dirDeg: 15, source: 'Colonia' },
+    },
+  };
+}
+
 export function mockWaterLevel(): WaterLevelResponse {
   // La serie termina 1 h antes de ahora, que es el atraso típico con que el INA
   // publica el nivel medido (el a5 lo inserta en un cron horario). Si el mock

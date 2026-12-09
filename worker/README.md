@@ -29,6 +29,49 @@ de CORS. Ver el porqué en `metar.js` y en `docs/PLAN.md`.
 curl "https://api.regatas.com.ar/shn/alturas" | head -3
 ```
 
+### Ruta `/carp/norden` (marea + viento OBSERVADOS de la CARP) — PROTOTIPO
+
+- `api.regatas.com.ar/carp/norden` → JSON propio con la marea y el viento **medidos**
+  (no pronóstico) del Piloto Norden, tal como los muestra el popup oficial de la CARP
+  (`comisionriodelaplata.org/servicios_main.php?sid=VM`, widget "MariWeb" en
+  `meteo.comisionriodelaplata.org`). Forma:
+
+  ```json
+  {
+    "station": "Norden", "sourceName": "Colonia", "tz": "UTC-3",
+    "tide": { "latest": { "time": "...", "heightM": 0.16, "source": "Colonia" },
+              "series": [[epochMs, heightM], ...] },
+    "wind": { "latest": { "time": "...", "speedKt": 0.9, "gustKt": 1.4, "dirDeg": 350.7 } }
+  }
+  ```
+
+  ```bash
+  curl "https://api.regatas.com.ar/carp/norden"
+  ```
+
+- **Cómo funciona:** `POST` a `ecsCommand.php?c=telemetry/updateTelemetry` con
+  `p=1&p1=2&p2=1&p3=1` (p1=2 es el id de Norden en MariWeb). La respuesta viene
+  envuelta como `<token>|JSON**<json>`; el Worker pela el prefijo y arma el JSON de
+  arriba. Requiere **cookie de sesión** (sin ella, el server devuelve un cascarón sin
+  datos), que el Worker intenta obtener con un POST "de cebado" previo.
+
+- **⚠️ Prototipo no verificado end-to-end.** El parser está probado contra datos
+  reales, pero el *handshake* de sesión no pudo testearse localmente (el server tiene
+  la cadena TLS rota + Diffie-Hellman débil; curl/node no llegan, el navegador y
+  Cloudflare sí). Al desplegar, probá la ruta:
+  - Si devuelve los datos → OK.
+  - Si devuelve `{"error":"parse","gotCookie":false,...}` → el cebado no estableció
+    sesión. El fallback sería pedir la raíz del widget con el `Referer` de la CARP,
+    **pero eso sortea su anti-hotlinking** (sirven el widget solo a su propio dominio;
+    por eso embeber el iframe desde otro sitio da 404). Esa decisión es del dueño del
+    proyecto: lo más prolijo es **pedirle acceso/una API a la CARP**.
+
+- **Ojo al integrar:** la marea está en **datum LIMB (CARP)**, distinto de la escala
+  SHN/INA que usa el resto de la app → mostrarla como panel propio, no mezclar con las
+  alertas de sudestada/amarra. Norden lo alimenta el sensor de **Colonia** (así lo
+  rotula la propia CARP). Las horas son **UTC-3** "naive". El "viento 24 h" original es
+  una rosa; el dato instantáneo (vel/ráfaga/dirección) es el aprovechable.
+
 ## Requisitos
 
 - La zona `regatas.com.ar` en Cloudflare (ya está: el DNS se gestiona ahí).

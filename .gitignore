@@ -43,3 +43,6 @@ next-env.d.ts
 
 # caché de ops re-descargable (archivo histórico de la CARP)
 validation/.cache/
+
+# caché/estado local de wrangler (Worker) — re-generable, no va al repo
+worker/.wrangler/

@@ -39687,3 +39687,1005 @@
 {"capturedAt":"2026-12-10T00:02:20.800Z","source":"INA","time":"2026-12-09T20:46","station":"Atalaya","heightM":1.419}
 {"capturedAt":"2026-12-10T00:02:20.800Z","source":"INA","time":"2026-12-09T20:48","station":"Pilote Norden","heightM":1.309}
 {"capturedAt":"2026-12-10T00:02:20.800Z","source":"INA","time":"2026-12-09T20:54","station":"Atalaya","heightM":1.34867}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:30","station":"Buenos Aires","heightM":1.433}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:30","station":"San Fernando","heightM":1.49976}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:39","station":"San Fernando","heightM":1.5}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:45","station":"Buenos Aires","heightM":1.457}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:45","station":"San Fernando","heightM":1.48516}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:49","station":"San Fernando","heightM":1.48}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:55","station":"La Plata","heightM":1.45173}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T20:58","station":"San Fernando","heightM":1.49274}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:00","station":"La Plata","heightM":1.41}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:00","station":"Pilote Norden","heightM":1.27}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:00","station":"Buenos Aires","heightM":1.461}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:00","station":"San Fernando","heightM":1.49509}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:00","station":"Atalaya","heightM":1.37933}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:04","station":"Atalaya","heightM":1.31}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:05","station":"La Plata","heightM":1.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:06","station":"Pilote Norden","heightM":1.26}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:09","station":"San Fernando","heightM":1.48}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:14","station":"Atalaya","heightM":1.342}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:15","station":"La Plata","heightM":1.29621}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:15","station":"Buenos Aires","heightM":1.488}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:15","station":"San Fernando","heightM":1.46584}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:16","station":"Atalaya","heightM":1.31667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:18","station":"Pilote Norden","heightM":1.246}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:19","station":"San Fernando","heightM":1.47}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:24","station":"Pilote Norden","heightM":1.238}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:24","station":"Atalaya","heightM":1.269}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:25","station":"La Plata","heightM":1.23699}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:28","station":"San Fernando","heightM":1.49429}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:29","station":"San Fernando","heightM":1.5}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:30","station":"Pilote Norden","heightM":1.26}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:30","station":"Buenos Aires","heightM":1.509}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:30","station":"San Fernando","heightM":1.49541}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:30","station":"Atalaya","heightM":1.21867}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:34","station":"La Plata","heightM":1.1821}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:34","station":"Atalaya","heightM":1.15}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:36","station":"Pilote Norden","heightM":1.24}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:37","station":"La Plata","heightM":1.17}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:39","station":"San Fernando","heightM":1.49}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:44","station":"Atalaya","heightM":1.03667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:45","station":"La Plata","heightM":1.12674}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:45","station":"Buenos Aires","heightM":1.447}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:45","station":"San Fernando","heightM":1.49245}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:46","station":"Atalaya","heightM":0.983}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:48","station":"Pilote Norden","heightM":1.254}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:49","station":"San Fernando","heightM":1.5}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:54","station":"Pilote Norden","heightM":1.2}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:54","station":"Atalaya","heightM":0.931333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:57","station":"La Plata","heightM":1.09254}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:58","station":"San Fernando","heightM":1.5076}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T21:59","station":"San Fernando","heightM":1.51}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:00","station":"La Plata","heightM":1.10335}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:00","station":"Pilote Norden","heightM":1.219}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:00","station":"Buenos Aires","heightM":1.437}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:00","station":"San Fernando","heightM":1.50748}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:00","station":"Atalaya","heightM":0.956667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:04","station":"Atalaya","heightM":0.96}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:05","station":"La Plata","heightM":1.11}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:06","station":"Pilote Norden","heightM":1.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:09","station":"San Fernando","heightM":1.52}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:14","station":"Atalaya","heightM":0.898333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:15","station":"La Plata","heightM":1.15071}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:15","station":"Buenos Aires","heightM":1.398}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:15","station":"San Fernando","heightM":1.51846}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:16","station":"Atalaya","heightM":0.879}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:18","station":"Pilote Norden","heightM":1.195}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:19","station":"San Fernando","heightM":1.51}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:24","station":"Pilote Norden","heightM":1.2}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:24","station":"Atalaya","heightM":0.805667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:25","station":"La Plata","heightM":1.14184}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:28","station":"San Fernando","heightM":1.47824}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:29","station":"San Fernando","heightM":1.48}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:30","station":"La Plata","heightM":1.19778}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:30","station":"Pilote Norden","heightM":1.189}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:30","station":"Buenos Aires","heightM":1.347}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:30","station":"San Fernando","heightM":1.472}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:30","station":"Atalaya","heightM":0.787667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:34","station":"Atalaya","heightM":0.8}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:35","station":"La Plata","heightM":1.21}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:36","station":"Pilote Norden","heightM":1.2}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:40","station":"San Fernando","heightM":1.44}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:44","station":"Atalaya","heightM":0.789667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:45","station":"La Plata","heightM":1.27498}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:45","station":"Buenos Aires","heightM":1.379}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:45","station":"San Fernando","heightM":1.42346}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:46","station":"Atalaya","heightM":0.779667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:48","station":"Pilote Norden","heightM":1.188}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:49","station":"San Fernando","heightM":1.41}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:54","station":"Pilote Norden","heightM":1.172}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:54","station":"Atalaya","heightM":0.801}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:55","station":"La Plata","heightM":1.25241}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T22:58","station":"San Fernando","heightM":1.39145}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:00","station":"La Plata","heightM":1.2022}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:00","station":"Pilote Norden","heightM":1.194}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:00","station":"Buenos Aires","heightM":1.343}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:00","station":"San Fernando","heightM":1.38731}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:00","station":"Atalaya","heightM":0.826333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:04","station":"Atalaya","heightM":0.84}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:05","station":"La Plata","heightM":1.18}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:06","station":"Pilote Norden","heightM":1.18}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:09","station":"San Fernando","heightM":1.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:14","station":"Atalaya","heightM":0.782}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:15","station":"Buenos Aires","heightM":1.299}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:15","station":"San Fernando","heightM":1.36819}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:16","station":"Atalaya","heightM":0.775667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:18","station":"Pilote Norden","heightM":1.141}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:19","station":"San Fernando","heightM":1.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:24","station":"Pilote Norden","heightM":1.129}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:24","station":"Atalaya","heightM":0.759}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:28","station":"San Fernando","heightM":1.34827}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:29","station":"San Fernando","heightM":1.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:30","station":"Pilote Norden","heightM":1.096}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:30","station":"Buenos Aires","heightM":1.248}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:30","station":"San Fernando","heightM":1.34453}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:30","station":"Atalaya","heightM":0.755}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:34","station":"Atalaya","heightM":0.75}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:36","station":"Pilote Norden","heightM":1.07}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:39","station":"San Fernando","heightM":1.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:44","station":"Atalaya","heightM":0.729667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:45","station":"Buenos Aires","heightM":1.188}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:45","station":"San Fernando","heightM":1.34183}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:46","station":"Atalaya","heightM":0.735}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:48","station":"Pilote Norden","heightM":1.016}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:49","station":"San Fernando","heightM":1.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:54","station":"Pilote Norden","heightM":1.002}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:54","station":"Atalaya","heightM":0.750667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:55","station":"La Plata","heightM":0.972781}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:58","station":"San Fernando","heightM":1.33575}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-09T23:59","station":"San Fernando","heightM":1.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:00","station":"La Plata","heightM":0.939364}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:00","station":"Pilote Norden","heightM":0.995}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:00","station":"Buenos Aires","heightM":1.192}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:00","station":"San Fernando","heightM":1.33344}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:00","station":"Atalaya","heightM":0.81}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:04","station":"Atalaya","heightM":0.85}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:05","station":"La Plata","heightM":0.93}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:09","station":"San Fernando","heightM":1.31}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:15","station":"La Plata","heightM":0.924724}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:15","station":"Buenos Aires","heightM":1.152}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:15","station":"San Fernando","heightM":1.29406}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:16","station":"Atalaya","heightM":0.782333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:18","station":"Pilote Norden","heightM":0.958}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:30","station":"La Plata","heightM":0.900868}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:30","station":"Pilote Norden","heightM":0.93}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:30","station":"Buenos Aires","heightM":1.111}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:30","station":"San Fernando","heightM":1.24951}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:30","station":"Atalaya","heightM":0.745667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:42","station":"Pilote Norden","heightM":0.898}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:45","station":"La Plata","heightM":0.888843}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:45","station":"Buenos Aires","heightM":1.056}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:45","station":"San Fernando","heightM":1.19556}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T00:46","station":"Atalaya","heightM":0.729667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:00","station":"La Plata","heightM":0.869078}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:00","station":"Pilote Norden","heightM":0.86}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:00","station":"Buenos Aires","heightM":0.998}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:00","station":"San Fernando","heightM":1.15298}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:00","station":"Atalaya","heightM":0.760333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:06","station":"Pilote Norden","heightM":0.84}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:15","station":"La Plata","heightM":0.842689}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:15","station":"Buenos Aires","heightM":0.936}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:15","station":"San Fernando","heightM":1.1229}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:16","station":"Atalaya","heightM":0.800667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:18","station":"Pilote Norden","heightM":0.823}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:19","station":"San Fernando","heightM":1.11}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:24","station":"Pilote Norden","heightM":0.816}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:24","station":"Atalaya","heightM":0.803}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:25","station":"La Plata","heightM":0.810611}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:28","station":"San Fernando","heightM":1.07481}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:29","station":"San Fernando","heightM":1.07}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:30","station":"La Plata","heightM":0.797753}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:30","station":"Pilote Norden","heightM":0.791}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:30","station":"Buenos Aires","heightM":0.818}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:30","station":"San Fernando","heightM":1.06685}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:30","station":"Atalaya","heightM":0.825667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:34","station":"Atalaya","heightM":0.81}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:35","station":"La Plata","heightM":0.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:36","station":"Pilote Norden","heightM":0.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:39","station":"San Fernando","heightM":1.03}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:44","station":"Atalaya","heightM":0.821}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:45","station":"La Plata","heightM":0.75086}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:45","station":"Buenos Aires","heightM":0.675}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:45","station":"San Fernando","heightM":1.00481}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:46","station":"Atalaya","heightM":0.83}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:48","station":"Pilote Norden","heightM":0.761}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:49","station":"San Fernando","heightM":0.99}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:54","station":"Pilote Norden","heightM":0.752}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:54","station":"Atalaya","heightM":0.817333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:55","station":"La Plata","heightM":0.708441}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:58","station":"San Fernando","heightM":0.938884}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T01:59","station":"San Fernando","heightM":0.93}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:00","station":"La Plata","heightM":0.720612}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:00","station":"Pilote Norden","heightM":0.739}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:00","station":"Buenos Aires","heightM":0.564}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:00","station":"San Fernando","heightM":0.929539}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:00","station":"Atalaya","heightM":0.818}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:04","station":"Atalaya","heightM":0.81}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:05","station":"La Plata","heightM":0.71}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:06","station":"Pilote Norden","heightM":0.73}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:09","station":"San Fernando","heightM":0.89}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:14","station":"Atalaya","heightM":0.779333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:15","station":"La Plata","heightM":0.660654}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:15","station":"Buenos Aires","heightM":0.435}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:15","station":"San Fernando","heightM":0.859332}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:16","station":"Atalaya","heightM":0.775}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:18","station":"Pilote Norden","heightM":0.825}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:20","station":"La Plata","heightM":0.63}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:20","station":"San Fernando","heightM":0.84}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:24","station":"Pilote Norden","heightM":0.845}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:24","station":"Atalaya","heightM":0.765333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:25","station":"La Plata","heightM":0.600685}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:28","station":"San Fernando","heightM":0.799855}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:29","station":"San Fernando","heightM":0.8}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:30","station":"La Plata","heightM":0.60064}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:30","station":"Pilote Norden","heightM":0.739}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:30","station":"Buenos Aires","heightM":0.301}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:30","station":"San Fernando","heightM":0.790414}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:30","station":"Atalaya","heightM":0.742667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:34","station":"Atalaya","heightM":0.72}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:35","station":"La Plata","heightM":0.55}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:36","station":"Pilote Norden","heightM":0.74}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:39","station":"San Fernando","heightM":0.75}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:44","station":"Atalaya","heightM":0.69}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:45","station":"La Plata","heightM":0.54302}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:45","station":"Buenos Aires","heightM":0.228}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:45","station":"San Fernando","heightM":0.723746}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:46","station":"Atalaya","heightM":0.679}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:48","station":"Pilote Norden","heightM":0.694}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:50","station":"San Fernando","heightM":0.7}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:54","station":"Atalaya","heightM":0.656}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:55","station":"La Plata","heightM":0.498936}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:58","station":"San Fernando","heightM":0.671745}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T02:59","station":"San Fernando","heightM":0.67}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:00","station":"La Plata","heightM":0.478325}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:00","station":"Pilote Norden","heightM":0.608}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:00","station":"Buenos Aires","heightM":0.219}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:00","station":"San Fernando","heightM":0.664846}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:00","station":"Atalaya","heightM":0.648}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:04","station":"Atalaya","heightM":0.63}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:06","station":"Pilote Norden","heightM":0.58}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:10","station":"La Plata","heightM":0.44}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:10","station":"San Fernando","heightM":0.630757}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:14","station":"Atalaya","heightM":0.616}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:15","station":"La Plata","heightM":0.416169}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:15","station":"Buenos Aires","heightM":0.181}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:15","station":"San Fernando","heightM":0.615864}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:16","station":"Atalaya","heightM":0.611667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:18","station":"Pilote Norden","heightM":0.558}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:19","station":"San Fernando","heightM":0.6}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:24","station":"Pilote Norden","heightM":0.552}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:24","station":"Atalaya","heightM":0.589333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:25","station":"La Plata","heightM":0.388282}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:28","station":"San Fernando","heightM":0.577362}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:29","station":"San Fernando","heightM":0.57}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:30","station":"La Plata","heightM":0.366461}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:30","station":"Pilote Norden","heightM":0.527}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:30","station":"Buenos Aires","heightM":0.17}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:30","station":"San Fernando","heightM":0.571535}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:30","station":"Atalaya","heightM":0.597}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:34","station":"Atalaya","heightM":0.59}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:35","station":"La Plata","heightM":0.38}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:36","station":"Pilote Norden","heightM":0.49}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:39","station":"San Fernando","heightM":0.55}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:44","station":"Atalaya","heightM":0.56}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:45","station":"La Plata","heightM":0.341166}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:45","station":"Buenos Aires","heightM":0.194}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:45","station":"San Fernando","heightM":0.530515}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:46","station":"Atalaya","heightM":0.558667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:48","station":"Pilote Norden","heightM":0.479}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:49","station":"San Fernando","heightM":0.52}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:54","station":"Pilote Norden","heightM":0.489}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:54","station":"Atalaya","heightM":0.546333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:55","station":"La Plata","heightM":0.348888}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:58","station":"San Fernando","heightM":0.498813}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T03:59","station":"San Fernando","heightM":0.5}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:00","station":"La Plata","heightM":0.351239}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:00","station":"Pilote Norden","heightM":0.481}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:00","station":"Buenos Aires","heightM":0.213}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:00","station":"San Fernando","heightM":0.495369}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:00","station":"Atalaya","heightM":0.542333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:04","station":"Atalaya","heightM":0.55}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:05","station":"La Plata","heightM":0.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:06","station":"Pilote Norden","heightM":0.5}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:09","station":"San Fernando","heightM":0.47}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:14","station":"Atalaya","heightM":0.534}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:15","station":"La Plata","heightM":0.377252}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:15","station":"Buenos Aires","heightM":0.228}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:15","station":"San Fernando","heightM":0.461848}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:16","station":"Atalaya","heightM":0.529}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:18","station":"Pilote Norden","heightM":0.504}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:19","station":"San Fernando","heightM":0.45}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:24","station":"Pilote Norden","heightM":0.499}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:24","station":"Atalaya","heightM":0.521333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:25","station":"La Plata","heightM":0.434469}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:28","station":"San Fernando","heightM":0.436971}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:29","station":"San Fernando","heightM":0.43}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:30","station":"La Plata","heightM":0.46954}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:30","station":"Pilote Norden","heightM":0.538}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:30","station":"Buenos Aires","heightM":0.217}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:30","station":"San Fernando","heightM":0.433633}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:30","station":"Atalaya","heightM":0.517}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:34","station":"Atalaya","heightM":0.51}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:35","station":"La Plata","heightM":0.51}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:36","station":"Pilote Norden","heightM":0.57}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:39","station":"San Fernando","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:44","station":"Atalaya","heightM":0.49}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:45","station":"La Plata","heightM":0.55946}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:45","station":"Buenos Aires","heightM":0.298}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:45","station":"San Fernando","heightM":0.408716}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:46","station":"Atalaya","heightM":0.484}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:48","station":"Pilote Norden","heightM":0.628}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:50","station":"San Fernando","heightM":0.4}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:54","station":"Pilote Norden","heightM":0.64}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:54","station":"Atalaya","heightM":0.467}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:57","station":"La Plata","heightM":0.638175}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:58","station":"San Fernando","heightM":0.38971}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T04:59","station":"San Fernando","heightM":0.39}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:00","station":"La Plata","heightM":0.652285}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:00","station":"Pilote Norden","heightM":0.654}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:00","station":"Buenos Aires","heightM":0.336}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:00","station":"San Fernando","heightM":0.386496}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:00","station":"Atalaya","heightM":0.465}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:04","station":"Atalaya","heightM":0.47}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:05","station":"La Plata","heightM":0.69}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:06","station":"Pilote Norden","heightM":0.67}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:09","station":"San Fernando","heightM":0.38}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:14","station":"Atalaya","heightM":0.496667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:15","station":"La Plata","heightM":0.727587}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:15","station":"Buenos Aires","heightM":0.365}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:15","station":"San Fernando","heightM":0.369966}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:16","station":"Atalaya","heightM":0.501333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:18","station":"Pilote Norden","heightM":0.716}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:19","station":"San Fernando","heightM":0.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:24","station":"Pilote Norden","heightM":0.725}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:24","station":"Atalaya","heightM":0.525}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:25","station":"La Plata","heightM":0.752858}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:28","station":"San Fernando","heightM":0.356678}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:29","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:30","station":"La Plata","heightM":0.774957}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:30","station":"Pilote Norden","heightM":0.725}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:30","station":"Buenos Aires","heightM":0.372}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:30","station":"San Fernando","heightM":0.354402}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:30","station":"Atalaya","heightM":0.558333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:34","station":"Atalaya","heightM":0.57}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:35","station":"La Plata","heightM":0.76}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:36","station":"Pilote Norden","heightM":0.72}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:39","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:44","station":"Atalaya","heightM":0.581}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:45","station":"La Plata","heightM":0.772512}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:45","station":"Buenos Aires","heightM":0.343}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:45","station":"San Fernando","heightM":0.343602}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:46","station":"Atalaya","heightM":0.587333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:48","station":"Pilote Norden","heightM":0.716}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:49","station":"San Fernando","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:54","station":"Pilote Norden","heightM":0.701}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:54","station":"Atalaya","heightM":0.626}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:55","station":"La Plata","heightM":0.715866}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:58","station":"San Fernando","heightM":0.350915}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T05:59","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:00","station":"La Plata","heightM":0.715852}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:00","station":"Pilote Norden","heightM":0.695}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:00","station":"Buenos Aires","heightM":0.311}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:00","station":"San Fernando","heightM":0.35487}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:00","station":"Atalaya","heightM":0.670333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:04","station":"Atalaya","heightM":0.66}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:05","station":"La Plata","heightM":0.7}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:06","station":"Pilote Norden","heightM":0.69}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:09","station":"San Fernando","heightM":0.38}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:14","station":"Atalaya","heightM":0.641667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:15","station":"La Plata","heightM":0.691008}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:15","station":"Buenos Aires","heightM":0.289}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:15","station":"San Fernando","heightM":0.389136}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:16","station":"Atalaya","heightM":0.642333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:18","station":"Pilote Norden","heightM":0.661}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:19","station":"San Fernando","heightM":0.4}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:24","station":"Pilote Norden","heightM":0.642}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:24","station":"Atalaya","heightM":0.659333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:25","station":"La Plata","heightM":0.663535}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:28","station":"San Fernando","heightM":0.414418}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:29","station":"San Fernando","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:30","station":"La Plata","heightM":0.640476}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:30","station":"Pilote Norden","heightM":0.64}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:30","station":"Buenos Aires","heightM":0.292}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:30","station":"San Fernando","heightM":0.417416}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:30","station":"Atalaya","heightM":0.677}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:34","station":"Atalaya","heightM":0.72}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:35","station":"La Plata","heightM":0.64}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:36","station":"Pilote Norden","heightM":0.63}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:39","station":"San Fernando","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:44","station":"Atalaya","heightM":0.828}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:45","station":"La Plata","heightM":0.628427}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:45","station":"Buenos Aires","heightM":0.276}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:45","station":"San Fernando","heightM":0.421625}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:46","station":"Atalaya","heightM":0.835}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:48","station":"Pilote Norden","heightM":0.613}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:49","station":"San Fernando","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:54","station":"Pilote Norden","heightM":0.607}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:54","station":"Atalaya","heightM":0.857667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:55","station":"La Plata","heightM":0.616852}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:58","station":"San Fernando","heightM":0.410558}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T06:59","station":"San Fernando","heightM":0.41}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:00","station":"La Plata","heightM":0.622728}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:00","station":"Pilote Norden","heightM":0.586}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:00","station":"Buenos Aires","heightM":0.279}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:00","station":"San Fernando","heightM":0.408687}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:00","station":"Atalaya","heightM":0.840667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:04","station":"Atalaya","heightM":0.81}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:05","station":"La Plata","heightM":0.61}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:06","station":"Pilote Norden","heightM":0.58}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:09","station":"San Fernando","heightM":0.4}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:14","station":"Atalaya","heightM":0.738333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:15","station":"La Plata","heightM":0.622663}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:15","station":"Buenos Aires","heightM":0.28}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:15","station":"San Fernando","heightM":0.39156}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:16","station":"Atalaya","heightM":0.719}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:18","station":"Pilote Norden","heightM":0.587}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:19","station":"San Fernando","heightM":0.39}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:24","station":"Pilote Norden","heightM":0.587}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:24","station":"Atalaya","heightM":0.667667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:25","station":"La Plata","heightM":0.63187}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:28","station":"San Fernando","heightM":0.375362}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:29","station":"San Fernando","heightM":0.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:30","station":"La Plata","heightM":0.634566}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:30","station":"Pilote Norden","heightM":0.584}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:30","station":"Buenos Aires","heightM":0.278}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:30","station":"San Fernando","heightM":0.373374}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:30","station":"Atalaya","heightM":0.633}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:34","station":"Atalaya","heightM":0.61}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:35","station":"La Plata","heightM":0.63}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:36","station":"Pilote Norden","heightM":0.6}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:39","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:44","station":"Atalaya","heightM":0.565667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:45","station":"La Plata","heightM":0.600359}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:45","station":"Buenos Aires","heightM":0.284}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:45","station":"San Fernando","heightM":0.357899}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:46","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:46","station":"Atalaya","heightM":0.557333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:48","station":"Pilote Norden","heightM":0.568}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:54","station":"Pilote Norden","heightM":0.561}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:54","station":"Atalaya","heightM":0.517667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:55","station":"La Plata","heightM":0.570759}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:58","station":"San Fernando","heightM":0.344363}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T07:59","station":"San Fernando","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:00","station":"La Plata","heightM":0.561747}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:00","station":"Pilote Norden","heightM":0.548}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:00","station":"Buenos Aires","heightM":0.303}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:00","station":"San Fernando","heightM":0.340848}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:00","station":"Atalaya","heightM":0.495}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:04","station":"Atalaya","heightM":0.48}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:05","station":"La Plata","heightM":0.56}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:06","station":"Pilote Norden","heightM":0.54}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:09","station":"San Fernando","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:14","station":"Atalaya","heightM":0.454}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:15","station":"La Plata","heightM":0.498554}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:15","station":"Buenos Aires","heightM":0.314}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:15","station":"San Fernando","heightM":0.33248}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:16","station":"Atalaya","heightM":0.448333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:18","station":"Pilote Norden","heightM":0.515}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:19","station":"San Fernando","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:24","station":"Pilote Norden","heightM":0.518}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:24","station":"Atalaya","heightM":0.434}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:25","station":"La Plata","heightM":0.45535}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:28","station":"San Fernando","heightM":0.32857}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:29","station":"San Fernando","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:30","station":"La Plata","heightM":0.428891}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:30","station":"Pilote Norden","heightM":0.509}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:30","station":"Buenos Aires","heightM":0.323}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:30","station":"San Fernando","heightM":0.327903}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:30","station":"Atalaya","heightM":0.417667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:34","station":"Atalaya","heightM":0.4}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:35","station":"La Plata","heightM":0.41}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:36","station":"Pilote Norden","heightM":0.49}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:39","station":"San Fernando","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:44","station":"Atalaya","heightM":0.382}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:45","station":"La Plata","heightM":0.377656}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:45","station":"Buenos Aires","heightM":0.325}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:45","station":"San Fernando","heightM":0.331153}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:46","station":"Atalaya","heightM":0.377}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:48","station":"Pilote Norden","heightM":0.466}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:49","station":"San Fernando","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:54","station":"Pilote Norden","heightM":0.455}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:54","station":"Atalaya","heightM":0.364333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:55","station":"La Plata","heightM":0.355789}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:58","station":"San Fernando","heightM":0.33542}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T08:59","station":"San Fernando","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:00","station":"Pilote Norden","heightM":0.441}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:00","station":"Buenos Aires","heightM":0.324}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:00","station":"San Fernando","heightM":0.337435}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:00","station":"Atalaya","heightM":0.368}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:04","station":"Atalaya","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:06","station":"Pilote Norden","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:09","station":"San Fernando","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:14","station":"Atalaya","heightM":0.346333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:15","station":"Buenos Aires","heightM":0.337}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:15","station":"San Fernando","heightM":0.346747}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:16","station":"Atalaya","heightM":0.347333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:18","station":"Pilote Norden","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:19","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:24","station":"Pilote Norden","heightM":0.418}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:24","station":"Atalaya","heightM":0.347667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:28","station":"San Fernando","heightM":0.355245}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:28","station":"Atalaya","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:30","station":"Pilote Norden","heightM":0.417}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:30","station":"Buenos Aires","heightM":0.334}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:30","station":"San Fernando","heightM":0.354889}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:30","station":"Atalaya","heightM":0.333667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:34","station":"Atalaya","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:36","station":"Pilote Norden","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:39","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:44","station":"Atalaya","heightM":0.310333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:45","station":"Buenos Aires","heightM":0.338}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:45","station":"San Fernando","heightM":0.358783}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:46","station":"Atalaya","heightM":0.298667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:48","station":"Pilote Norden","heightM":0.411}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:49","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:54","station":"Pilote Norden","heightM":0.397}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:54","station":"Atalaya","heightM":0.288667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:58","station":"San Fernando","heightM":0.357563}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T09:59","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:00","station":"La Plata","heightM":0.339332}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:00","station":"Pilote Norden","heightM":0.391}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:00","station":"Buenos Aires","heightM":0.299}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:00","station":"San Fernando","heightM":0.356946}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:00","station":"Atalaya","heightM":0.268}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:04","station":"Atalaya","heightM":0.27}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:05","station":"La Plata","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:06","station":"Pilote Norden","heightM":0.38}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:09","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:14","station":"Atalaya","heightM":0.269333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:15","station":"La Plata","heightM":0.351728}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:15","station":"Buenos Aires","heightM":0.249}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:15","station":"San Fernando","heightM":0.355217}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:16","station":"Atalaya","heightM":0.268333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:18","station":"Pilote Norden","heightM":0.367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:19","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:24","station":"Pilote Norden","heightM":0.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:26","station":"La Plata","heightM":0.330203}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:26","station":"Atalaya","heightM":0.271667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:28","station":"San Fernando","heightM":0.353929}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:29","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:30","station":"La Plata","heightM":0.338631}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:30","station":"Pilote Norden","heightM":0.368}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:30","station":"Buenos Aires","heightM":0.213}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:30","station":"San Fernando","heightM":0.355408}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:30","station":"Atalaya","heightM":0.271667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:34","station":"Atalaya","heightM":0.28}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:35","station":"La Plata","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:36","station":"Pilote Norden","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:39","station":"San Fernando","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:44","station":"Atalaya","heightM":0.282667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:45","station":"Buenos Aires","heightM":0.192}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:45","station":"San Fernando","heightM":0.354987}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:46","station":"La Plata","heightM":0.375277}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:46","station":"Atalaya","heightM":0.277667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:48","station":"Pilote Norden","heightM":0.353}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:49","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:54","station":"Pilote Norden","heightM":0.358}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:54","station":"Atalaya","heightM":0.308333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:58","station":"San Fernando","heightM":0.349481}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T10:59","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:00","station":"Pilote Norden","heightM":0.359}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:00","station":"Buenos Aires","heightM":0.173}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:00","station":"San Fernando","heightM":0.34847}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:00","station":"Atalaya","heightM":0.327667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:04","station":"Atalaya","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:06","station":"Pilote Norden","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:09","station":"San Fernando","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:14","station":"Atalaya","heightM":0.330333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:15","station":"Buenos Aires","heightM":0.152}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:15","station":"San Fernando","heightM":0.336803}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:16","station":"Atalaya","heightM":0.331667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:18","station":"Pilote Norden","heightM":0.348}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:19","station":"San Fernando","heightM":0.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:24","station":"Pilote Norden","heightM":0.348}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:24","station":"Atalaya","heightM":0.355}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:28","station":"San Fernando","heightM":0.320792}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:29","station":"San Fernando","heightM":0.32}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:30","station":"Pilote Norden","heightM":0.362}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:30","station":"Buenos Aires","heightM":0.134}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:30","station":"San Fernando","heightM":0.316516}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:30","station":"Atalaya","heightM":0.359}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:34","station":"Atalaya","heightM":0.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:36","station":"Pilote Norden","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:38","station":"La Plata","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:39","station":"San Fernando","heightM":0.3}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:40","station":"La Plata","heightM":0.327486}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:44","station":"Atalaya","heightM":0.401333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:45","station":"Buenos Aires","heightM":0.114}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:45","station":"San Fernando","heightM":0.29356}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:46","station":"Atalaya","heightM":0.403}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:48","station":"Pilote Norden","heightM":0.336}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:49","station":"San Fernando","heightM":0.29}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:54","station":"Pilote Norden","heightM":0.339}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:54","station":"Atalaya","heightM":0.404333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:58","station":"San Fernando","heightM":0.273183}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T11:59","station":"San Fernando","heightM":0.27}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:00","station":"Pilote Norden","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:00","station":"Buenos Aires","heightM":0.085}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:00","station":"San Fernando","heightM":0.269728}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:00","station":"Atalaya","heightM":0.408}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:04","station":"Atalaya","heightM":0.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:06","station":"Pilote Norden","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:09","station":"San Fernando","heightM":0.25}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:10","station":"Buenos Aires","heightM":0.071}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:14","station":"Atalaya","heightM":0.464}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:15","station":"Buenos Aires","heightM":0.069}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:15","station":"San Fernando","heightM":0.245185}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:16","station":"Atalaya","heightM":0.469}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:17","station":"La Plata","heightM":0.340669}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:18","station":"Pilote Norden","heightM":0.341}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:19","station":"San Fernando","heightM":0.24}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:24","station":"Atalaya","heightM":0.483}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:28","station":"San Fernando","heightM":0.23044}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:29","station":"San Fernando","heightM":0.23}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:30","station":"Pilote Norden","heightM":0.347}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:30","station":"Buenos Aires","heightM":0.062}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:30","station":"San Fernando","heightM":0.229294}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:30","station":"Atalaya","heightM":0.516333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:34","station":"Atalaya","heightM":0.54}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:36","station":"Pilote Norden","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:40","station":"Buenos Aires","heightM":0.048}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:40","station":"San Fernando","heightM":0.217506}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:44","station":"Atalaya","heightM":0.576333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:45","station":"Buenos Aires","heightM":0.049}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:45","station":"San Fernando","heightM":0.212979}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:46","station":"Atalaya","heightM":0.585}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:48","station":"Pilote Norden","heightM":0.341}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:49","station":"San Fernando","heightM":0.21}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:54","station":"Pilote Norden","heightM":0.339}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:54","station":"Atalaya","heightM":0.634667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:58","station":"San Fernando","heightM":0.205913}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T12:59","station":"La Plata","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:00","station":"La Plata","heightM":0.333891}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:00","station":"Pilote Norden","heightM":0.335}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:00","station":"Buenos Aires","heightM":0.048}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:00","station":"San Fernando","heightM":0.203994}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:00","station":"Atalaya","heightM":0.642333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:04","station":"Atalaya","heightM":0.67}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:06","station":"Pilote Norden","heightM":0.34}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:07","station":"La Plata","heightM":0.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:10","station":"San Fernando","heightM":0.2}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:14","station":"Atalaya","heightM":0.726}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:15","station":"La Plata","heightM":0.34384}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:15","station":"Buenos Aires","heightM":0.056}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:15","station":"San Fernando","heightM":0.195458}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:16","station":"Atalaya","heightM":0.728}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:18","station":"Pilote Norden","heightM":0.334}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:19","station":"San Fernando","heightM":0.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:22","station":"La Plata","heightM":0.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:24","station":"Pilote Norden","heightM":0.343}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:24","station":"Atalaya","heightM":0.738}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:28","station":"San Fernando","heightM":0.186755}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:29","station":"San Fernando","heightM":0.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:30","station":"Buenos Aires","heightM":0.072}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:30","station":"San Fernando","heightM":0.18623}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:30","station":"Atalaya","heightM":0.773667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:34","station":"Atalaya","heightM":0.8}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:36","station":"Pilote Norden","heightM":0.367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:39","station":"San Fernando","heightM":0.18}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:40","station":"Buenos Aires","heightM":0.082}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:44","station":"Atalaya","heightM":0.827}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:45","station":"Buenos Aires","heightM":0.083}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:45","station":"San Fernando","heightM":0.179272}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:46","station":"Atalaya","heightM":0.835333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:48","station":"Pilote Norden","heightM":0.396}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:50","station":"San Fernando","heightM":0.18}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:54","station":"Pilote Norden","heightM":0.412}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:54","station":"Atalaya","heightM":0.878333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T13:58","station":"San Fernando","heightM":0.174719}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:00","station":"La Plata","heightM":0.506944}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:00","station":"Pilote Norden","heightM":0.426}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:00","station":"Buenos Aires","heightM":0.092}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:00","station":"San Fernando","heightM":0.174539}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:00","station":"Atalaya","heightM":0.908667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:04","station":"Atalaya","heightM":0.92}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:05","station":"La Plata","heightM":0.55}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:06","station":"Pilote Norden","heightM":0.44}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:09","station":"San Fernando","heightM":0.17}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:12","station":"Pilote Norden","heightM":0.469}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:14","station":"Atalaya","heightM":0.965667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:15","station":"La Plata","heightM":0.608757}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:15","station":"Buenos Aires","heightM":0.093}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:15","station":"San Fernando","heightM":0.171874}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:16","station":"Atalaya","heightM":0.971}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:19","station":"San Fernando","heightM":0.17}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:24","station":"Pilote Norden","heightM":0.524}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:24","station":"Atalaya","heightM":0.985}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:25","station":"La Plata","heightM":0.673983}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:28","station":"San Fernando","heightM":0.172256}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:29","station":"San Fernando","heightM":0.17}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:30","station":"La Plata","heightM":0.703732}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:30","station":"Pilote Norden","heightM":0.549}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:30","station":"Buenos Aires","heightM":0.103}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:30","station":"San Fernando","heightM":0.172852}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:30","station":"Atalaya","heightM":1.02067}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:34","station":"Atalaya","heightM":1}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:35","station":"La Plata","heightM":0.68}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:36","station":"Pilote Norden","heightM":0.58}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:39","station":"San Fernando","heightM":0.18}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:40","station":"La Plata","heightM":0.730173}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:42","station":"Pilote Norden","heightM":0.602}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:44","station":"Atalaya","heightM":1.05833}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:45","station":"Buenos Aires","heightM":0.127}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:45","station":"San Fernando","heightM":0.182395}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:46","station":"Atalaya","heightM":1.05367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:49","station":"San Fernando","heightM":0.18}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:54","station":"Atalaya","heightM":1.08167}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:58","station":"San Fernando","heightM":0.187735}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T14:59","station":"San Fernando","heightM":0.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:00","station":"Pilote Norden","heightM":0.678}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:00","station":"Buenos Aires","heightM":0.153}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:00","station":"San Fernando","heightM":0.188161}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:00","station":"Atalaya","heightM":1.08567}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:04","station":"Atalaya","heightM":1.1}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:09","station":"San Fernando","heightM":0.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:14","station":"Atalaya","heightM":1.135}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:15","station":"Buenos Aires","heightM":0.184}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:15","station":"San Fernando","heightM":0.193306}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:16","station":"Atalaya","heightM":1.148}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:18","station":"Pilote Norden","heightM":0.737}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:19","station":"San Fernando","heightM":0.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:24","station":"Pilote Norden","heightM":0.76}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:24","station":"Atalaya","heightM":1.165}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:28","station":"San Fernando","heightM":0.201966}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:29","station":"San Fernando","heightM":0.2}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:30","station":"Buenos Aires","heightM":0.245}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:30","station":"San Fernando","heightM":0.20475}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:30","station":"Atalaya","heightM":1.18933}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:34","station":"Atalaya","heightM":1.23}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:36","station":"Pilote Norden","heightM":0.79}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:39","station":"San Fernando","heightM":0.21}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:42","station":"Pilote Norden","heightM":0.847}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:44","station":"Atalaya","heightM":1.25433}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:45","station":"Buenos Aires","heightM":0.308}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:45","station":"San Fernando","heightM":0.216165}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:46","station":"Atalaya","heightM":1.26533}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:49","station":"San Fernando","heightM":0.22}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:54","station":"Pilote Norden","heightM":0.881}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:54","station":"Atalaya","heightM":1.31367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:58","station":"San Fernando","heightM":0.221644}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T15:59","station":"San Fernando","heightM":0.22}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:00","station":"Pilote Norden","heightM":0.89}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:00","station":"Buenos Aires","heightM":0.39}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:00","station":"San Fernando","heightM":0.222499}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:00","station":"Atalaya","heightM":1.32933}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:04","station":"Atalaya","heightM":1.36}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:10","station":"San Fernando","heightM":0.23}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:14","station":"Atalaya","heightM":1.41833}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:15","station":"Buenos Aires","heightM":0.481}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:15","station":"San Fernando","heightM":0.233317}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:16","station":"Atalaya","heightM":1.417}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:18","station":"La Plata","heightM":1.20188}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:18","station":"Pilote Norden","heightM":0.953}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:23","station":"San Fernando","heightM":0.243966}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:24","station":"Pilote Norden","heightM":0.988}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:24","station":"San Fernando","heightM":0.25}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:30","station":"La Plata","heightM":1.22812}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:30","station":"Pilote Norden","heightM":1.01}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:30","station":"Buenos Aires","heightM":0.575}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:30","station":"San Fernando","heightM":0.257272}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:30","station":"Atalaya","heightM":1.47667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:31","station":"San Fernando","heightM":0.26}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:34","station":"Atalaya","heightM":1.49}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:35","station":"La Plata","heightM":1.26}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:36","station":"Pilote Norden","heightM":1.03}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:40","station":"San Fernando","heightM":0.29}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:44","station":"Atalaya","heightM":1.501}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:45","station":"La Plata","heightM":1.27295}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:45","station":"Buenos Aires","heightM":0.664}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:45","station":"San Fernando","heightM":0.305257}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:46","station":"Atalaya","heightM":1.521}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:48","station":"Pilote Norden","heightM":1.066}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:49","station":"San Fernando","heightM":0.32}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:54","station":"Pilote Norden","heightM":1.085}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:54","station":"Atalaya","heightM":1.53067}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:55","station":"La Plata","heightM":1.30038}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T16:58","station":"San Fernando","heightM":0.377356}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:00","station":"La Plata","heightM":1.31245}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:00","station":"Pilote Norden","heightM":1.105}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:00","station":"Buenos Aires","heightM":0.754}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:00","station":"San Fernando","heightM":0.391127}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:00","station":"Atalaya","heightM":1.52967}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:04","station":"Atalaya","heightM":1.52}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:05","station":"La Plata","heightM":1.33}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:06","station":"Pilote Norden","heightM":1.12}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:09","station":"San Fernando","heightM":0.46}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:14","station":"Atalaya","heightM":1.54167}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:15","station":"La Plata","heightM":1.34915}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:15","station":"Buenos Aires","heightM":0.848}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:15","station":"San Fernando","heightM":0.50358}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:16","station":"Atalaya","heightM":1.54067}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:18","station":"Pilote Norden","heightM":1.159}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:19","station":"San Fernando","heightM":0.53}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:24","station":"Pilote Norden","heightM":1.172}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:24","station":"Atalaya","heightM":1.55933}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:25","station":"La Plata","heightM":1.36244}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:28","station":"San Fernando","heightM":0.6039}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:29","station":"San Fernando","heightM":0.61}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:30","station":"La Plata","heightM":1.3691}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:30","station":"Pilote Norden","heightM":1.196}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:30","station":"Buenos Aires","heightM":0.945}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:30","station":"San Fernando","heightM":0.620394}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:30","station":"Atalaya","heightM":1.57133}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:34","station":"Atalaya","heightM":1.57}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:35","station":"La Plata","heightM":1.38}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:36","station":"Pilote Norden","heightM":1.21}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:39","station":"San Fernando","heightM":0.69}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:44","station":"Atalaya","heightM":1.59567}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:45","station":"La Plata","heightM":1.39677}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:45","station":"Buenos Aires","heightM":1.044}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:45","station":"San Fernando","heightM":0.738326}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:46","station":"Atalaya","heightM":1.588}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:48","station":"Pilote Norden","heightM":1.249}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:49","station":"San Fernando","heightM":0.77}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:54","station":"Pilote Norden","heightM":1.268}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:54","station":"Atalaya","heightM":1.56433}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:55","station":"La Plata","heightM":1.42233}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T17:58","station":"San Fernando","heightM":0.832401}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:00","station":"La Plata","heightM":1.43419}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:00","station":"Pilote Norden","heightM":1.277}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:00","station":"Buenos Aires","heightM":1.14}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:00","station":"San Fernando","heightM":0.847547}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:00","station":"Atalaya","heightM":1.57167}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:04","station":"Atalaya","heightM":1.58}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:05","station":"La Plata","heightM":1.45}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:06","station":"Pilote Norden","heightM":1.3}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:09","station":"San Fernando","heightM":0.91}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:14","station":"Atalaya","heightM":1.56233}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:15","station":"La Plata","heightM":1.47722}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:15","station":"Buenos Aires","heightM":1.226}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:15","station":"San Fernando","heightM":0.954456}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:16","station":"Atalaya","heightM":1.554}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:18","station":"Pilote Norden","heightM":1.326}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:19","station":"San Fernando","heightM":0.98}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:24","station":"Pilote Norden","heightM":1.35}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:24","station":"Atalaya","heightM":1.58167}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:26","station":"La Plata","heightM":1.50345}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:28","station":"San Fernando","heightM":1.04443}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:29","station":"San Fernando","heightM":1.05}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:30","station":"La Plata","heightM":1.51154}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:30","station":"Pilote Norden","heightM":1.367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:30","station":"Buenos Aires","heightM":1.303}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:30","station":"San Fernando","heightM":1.05792}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:30","station":"Atalaya","heightM":1.59033}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:34","station":"Atalaya","heightM":1.59}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:35","station":"La Plata","heightM":1.52}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:36","station":"Pilote Norden","heightM":1.39}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:39","station":"San Fernando","heightM":1.12}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:44","station":"Atalaya","heightM":1.58367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:45","station":"La Plata","heightM":1.54623}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:45","station":"Buenos Aires","heightM":1.369}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:45","station":"San Fernando","heightM":1.16361}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:46","station":"Atalaya","heightM":1.58367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:48","station":"Pilote Norden","heightM":1.421}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:49","station":"San Fernando","heightM":1.19}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:54","station":"Pilote Norden","heightM":1.436}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:54","station":"Atalaya","heightM":1.596}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:55","station":"La Plata","heightM":1.56546}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:58","station":"San Fernando","heightM":1.25055}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T18:59","station":"San Fernando","heightM":1.26}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:00","station":"La Plata","heightM":1.57704}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:00","station":"Pilote Norden","heightM":1.454}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:00","station":"Buenos Aires","heightM":1.429}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:00","station":"San Fernando","heightM":1.26213}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:00","station":"Atalaya","heightM":1.598}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:04","station":"Atalaya","heightM":1.6}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:05","station":"La Plata","heightM":1.59}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:06","station":"Pilote Norden","heightM":1.48}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:09","station":"San Fernando","heightM":1.31}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:14","station":"Atalaya","heightM":1.62367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:15","station":"La Plata","heightM":1.62073}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:15","station":"Buenos Aires","heightM":1.481}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:15","station":"San Fernando","heightM":1.34554}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:16","station":"Atalaya","heightM":1.62767}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:18","station":"Pilote Norden","heightM":1.503}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:19","station":"San Fernando","heightM":1.37}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:24","station":"Atalaya","heightM":1.60767}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:28","station":"San Fernando","heightM":1.41319}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:29","station":"San Fernando","heightM":1.42}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:30","station":"Pilote Norden","heightM":1.529}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:30","station":"Buenos Aires","heightM":1.536}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:30","station":"San Fernando","heightM":1.42255}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:30","station":"Atalaya","heightM":1.608}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:34","station":"Atalaya","heightM":1.61}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:36","station":"Pilote Norden","heightM":1.54}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:39","station":"San Fernando","heightM":1.46}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:42","station":"Pilote Norden","heightM":1.562}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:44","station":"Atalaya","heightM":1.622}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:45","station":"Buenos Aires","heightM":1.588}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:45","station":"San Fernando","heightM":1.4845}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:46","station":"Atalaya","heightM":1.62667}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:49","station":"San Fernando","heightM":1.5}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:54","station":"Pilote Norden","heightM":1.594}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:54","station":"Atalaya","heightM":1.633}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:58","station":"San Fernando","heightM":1.53262}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T19:59","station":"San Fernando","heightM":1.54}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:00","station":"Buenos Aires","heightM":1.631}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:00","station":"San Fernando","heightM":1.5394}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:00","station":"Atalaya","heightM":1.648}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:04","station":"Atalaya","heightM":1.64}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:09","station":"San Fernando","heightM":1.57}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:14","station":"Atalaya","heightM":1.65833}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:15","station":"La Plata","heightM":1.75403}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:15","station":"Buenos Aires","heightM":1.67}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:15","station":"San Fernando","heightM":1.59117}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:16","station":"Atalaya","heightM":1.65933}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:19","station":"San Fernando","heightM":1.6}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:24","station":"Pilote Norden","heightM":1.658}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:24","station":"Atalaya","heightM":1.66933}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:25","station":"La Plata","heightM":1.75885}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:28","station":"San Fernando","heightM":1.63251}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:29","station":"San Fernando","heightM":1.63}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:30","station":"La Plata","heightM":1.7538}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:30","station":"Pilote Norden","heightM":1.665}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:30","station":"Buenos Aires","heightM":1.705}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:30","station":"San Fernando","heightM":1.63988}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:30","station":"Atalaya","heightM":1.67267}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:34","station":"Atalaya","heightM":1.69}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:35","station":"La Plata","heightM":1.75}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:36","station":"Pilote Norden","heightM":1.68}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:39","station":"San Fernando","heightM":1.67}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:42","station":"Pilote Norden","heightM":1.682}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:44","station":"Atalaya","heightM":1.71267}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:45","station":"La Plata","heightM":1.76927}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:45","station":"Buenos Aires","heightM":1.74}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:45","station":"San Fernando","heightM":1.68633}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:46","station":"Atalaya","heightM":1.71733}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:49","station":"San Fernando","heightM":1.7}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:54","station":"Atalaya","heightM":1.73067}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:55","station":"La Plata","heightM":1.7761}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T20:58","station":"San Fernando","heightM":1.72193}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:00","station":"La Plata","heightM":1.77693}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:00","station":"Pilote Norden","heightM":1.694}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:00","station":"Buenos Aires","heightM":1.776}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:00","station":"San Fernando","heightM":1.72878}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:00","station":"Atalaya","heightM":1.73367}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:04","station":"Atalaya","heightM":1.74}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:05","station":"La Plata","heightM":1.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:06","station":"Pilote Norden","heightM":1.76}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:10","station":"San Fernando","heightM":1.75533}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:14","station":"Atalaya","heightM":1.73533}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:15","station":"La Plata","heightM":1.78535}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:15","station":"Buenos Aires","heightM":1.807}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:15","station":"San Fernando","heightM":1.76617}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:16","station":"Atalaya","heightM":1.731}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:18","station":"Pilote Norden","heightM":1.715}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:19","station":"San Fernando","heightM":1.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:24","station":"Pilote Norden","heightM":1.729}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:24","station":"Atalaya","heightM":1.73167}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:25","station":"La Plata","heightM":1.78476}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:28","station":"San Fernando","heightM":1.79738}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:29","station":"San Fernando","heightM":1.8}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:30","station":"La Plata","heightM":1.78537}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:30","station":"Pilote Norden","heightM":1.734}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:30","station":"Buenos Aires","heightM":1.83}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:30","station":"San Fernando","heightM":1.80244}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:30","station":"Atalaya","heightM":1.73633}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:34","station":"Atalaya","heightM":1.74}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:35","station":"La Plata","heightM":1.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:36","station":"Pilote Norden","heightM":1.74}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:39","station":"San Fernando","heightM":1.82}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:44","station":"Atalaya","heightM":1.757}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:45","station":"La Plata","heightM":1.80681}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:45","station":"Buenos Aires","heightM":1.849}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:45","station":"San Fernando","heightM":1.83721}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:46","station":"Atalaya","heightM":1.76333}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:48","station":"Pilote Norden","heightM":1.753}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:49","station":"San Fernando","heightM":1.84}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:54","station":"Atalaya","heightM":1.75567}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:55","station":"La Plata","heightM":1.83143}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:58","station":"San Fernando","heightM":1.86058}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T21:59","station":"San Fernando","heightM":1.86}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:00","station":"La Plata","heightM":1.82279}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:00","station":"Pilote Norden","heightM":1.765}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:00","station":"Buenos Aires","heightM":1.884}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:00","station":"San Fernando","heightM":1.86325}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:00","station":"Atalaya","heightM":1.74633}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:04","station":"Atalaya","heightM":1.75}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:05","station":"La Plata","heightM":1.83}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:06","station":"Pilote Norden","heightM":1.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:09","station":"San Fernando","heightM":1.88}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:14","station":"Atalaya","heightM":1.753}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:15","station":"La Plata","heightM":1.85475}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:15","station":"Buenos Aires","heightM":1.839}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:15","station":"San Fernando","heightM":1.88482}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:16","station":"Atalaya","heightM":1.755}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:18","station":"Pilote Norden","heightM":1.796}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:19","station":"San Fernando","heightM":1.89}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:24","station":"Atalaya","heightM":1.77}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:25","station":"La Plata","heightM":1.86565}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:28","station":"San Fernando","heightM":1.90169}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:29","station":"San Fernando","heightM":1.9}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:30","station":"La Plata","heightM":1.87058}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:30","station":"Pilote Norden","heightM":1.819}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:30","station":"Atalaya","heightM":1.784}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:34","station":"Atalaya","heightM":1.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:35","station":"La Plata","heightM":1.87}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:36","station":"Pilote Norden","heightM":1.83}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:44","station":"Atalaya","heightM":1.784}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:45","station":"La Plata","heightM":1.86941}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:46","station":"Atalaya","heightM":1.78}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:48","station":"Pilote Norden","heightM":1.844}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:54","station":"Atalaya","heightM":1.78867}
+{"capturedAt":"2026-12-11T02:34:05.999Z","source":"INA","time":"2026-12-10T22:55","station":"La Plata","heightM":1.87472}

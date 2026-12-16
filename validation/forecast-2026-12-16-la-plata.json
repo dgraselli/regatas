@@ -1,0 +1,167 @@
+{
+  "capturedAt": "2026-12-16T04:17:32.620Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "La Plata",
+    "lat": -34.8399,
+    "lon": -57.9234
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-16",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 20,
+        "windDirDominant": 14,
+        "precipTotalMm": 0,
+        "visibilityMinM": 37740
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (27 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 27,
+        "windDirDominant": 342,
+        "precipTotalMm": 0,
+        "visibilityMinM": 30440
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~4 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 18,
+        "windDirDominant": 187,
+        "precipTotalMm": 1.8,
+        "visibilityMinM": 7940
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 19,
+        "windDirDominant": 85,
+        "precipTotalMm": 0,
+        "visibilityMinM": 33640
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (12.3 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 20,
+        "windDirDominant": 113,
+        "precipTotalMm": 12.3,
+        "visibilityMinM": 3000
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 23,
+        "windDirDominant": 74,
+        "precipTotalMm": 0.9,
+        "visibilityMinM": 16440
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 23,
+        "windDirDominant": 54,
+        "precipTotalMm": 1.8,
+        "visibilityMinM": 43480
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-21T11:00",
+      "endsAt": "2026-12-22T07:00",
+      "durationH": 21,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "hours": 13,
+          "severity": 1
+        },
+        {
+          "date": "2026-12-22",
+          "hours": 8,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 9,
+      "source": "nivel",
+      "peakLevelM": 0.55
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-17T23:00",
+      "endsAt": "2026-12-18T00:00",
+      "durationH": 2,
+      "severity": 1,
+      "minVisibilityM": 2660
+    },
+    {
+      "startsAt": "2026-12-18T03:00",
+      "endsAt": "2026-12-18T06:00",
+      "durationH": 4,
+      "severity": 1,
+      "minVisibilityM": 2660
+    },
+    {
+      "startsAt": "2026-12-20T12:00",
+      "endsAt": "2026-12-20T12:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3000
+    }
+  ]
+}

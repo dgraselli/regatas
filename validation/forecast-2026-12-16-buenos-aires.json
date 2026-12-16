@@ -1,0 +1,185 @@
+{
+  "capturedAt": "2026-12-16T04:17:30.022Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.37
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-16",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 22,
+        "windDirDominant": 60,
+        "precipTotalMm": 0,
+        "visibilityMinM": 46940
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (26 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 26,
+        "windDirDominant": 348,
+        "precipTotalMm": 0.2,
+        "visibilityMinM": 7880
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~3 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 3,
+        "gustPeakKt": 20,
+        "windDirDominant": 172,
+        "precipTotalMm": 0.9,
+        "visibilityMinM": 5040
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 21,
+        "windDirDominant": 94,
+        "precipTotalMm": 0,
+        "visibilityMinM": 34280
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (12.3 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 23,
+        "windDirDominant": 97,
+        "precipTotalMm": 12.3,
+        "visibilityMinM": 3520
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (27 kt)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 27,
+        "windDirDominant": 92,
+        "precipTotalMm": 0,
+        "visibilityMinM": 24260
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 23,
+        "windDirDominant": 54,
+        "precipTotalMm": 1.2,
+        "visibilityMinM": 42740
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-16T00:00",
+      "endsAt": "2026-12-16T03:00",
+      "durationH": 4,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-16",
+          "hours": 4,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 3,
+      "source": "nivel",
+      "peakLevelM": 0.52
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-21T10:00",
+      "endsAt": "2026-12-22T09:00",
+      "durationH": 24,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "hours": 14,
+          "severity": 2
+        },
+        {
+          "date": "2026-12-22",
+          "hours": 10,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 8,
+      "source": "nivel",
+      "peakLevelM": 0.61
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-18T00:00",
+      "endsAt": "2026-12-18T00:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 2980
+    },
+    {
+      "startsAt": "2026-12-18T02:00",
+      "endsAt": "2026-12-18T03:00",
+      "durationH": 2,
+      "severity": 1,
+      "minVisibilityM": 3580
+    },
+    {
+      "startsAt": "2026-12-20T12:00",
+      "endsAt": "2026-12-20T12:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3520
+    }
+  ]
+}

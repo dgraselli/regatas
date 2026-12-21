@@ -1,0 +1,190 @@
+{
+  "capturedAt": "2026-12-21T18:54:06.680Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "La Plata",
+    "lat": -34.8399,
+    "lon": -57.9234
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-21",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (9.9 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 16,
+        "windDirDominant": 7,
+        "precipTotalMm": 9.9,
+        "visibilityMinM": 1940
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (6.1 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 20,
+        "windDirDominant": 10,
+        "precipTotalMm": 6.1,
+        "visibilityMinM": 1980
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~4 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 24,
+        "windDirDominant": 337,
+        "precipTotalMm": 1.2,
+        "visibilityMinM": 10620
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~4 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 21,
+        "windDirDominant": 208,
+        "precipTotalMm": 0.5,
+        "visibilityMinM": 8300
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (7.4 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 24,
+        "windDirDominant": 112,
+        "precipTotalMm": 7.4,
+        "visibilityMinM": 2200
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (26 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 26,
+        "windDirDominant": 257,
+        "precipTotalMm": 0,
+        "visibilityMinM": 40320
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 21,
+        "windDirDominant": 42,
+        "precipTotalMm": 0,
+        "visibilityMinM": 51020
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-27T01:00",
+      "endsAt": "2026-12-27T23:00",
+      "durationH": 23,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 23,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 5,
+      "source": "nivel",
+      "peakLevelM": 0.84
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-21T08:00",
+      "endsAt": "2026-12-21T10:00",
+      "durationH": 3,
+      "severity": 1,
+      "minVisibilityM": 1940
+    },
+    {
+      "startsAt": "2026-12-21T23:00",
+      "endsAt": "2026-12-21T23:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3840
+    },
+    {
+      "startsAt": "2026-12-22T03:00",
+      "endsAt": "2026-12-22T03:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 1220
+    },
+    {
+      "startsAt": "2026-12-22T19:00",
+      "endsAt": "2026-12-22T21:00",
+      "durationH": 3,
+      "severity": 1,
+      "minVisibilityM": 1980
+    },
+    {
+      "startsAt": "2026-12-23T04:00",
+      "endsAt": "2026-12-23T04:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 1800
+    },
+    {
+      "startsAt": "2026-12-23T22:00",
+      "endsAt": "2026-12-23T22:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 2780
+    },
+    {
+      "startsAt": "2026-12-25T18:00",
+      "endsAt": "2026-12-25T18:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 2200
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "capturedAt": "2026-12-22T16:42:33.339Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "San Fernando",
+    "lat": -34.433,
+    "lon": -58.55
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-22",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (5.2 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 23,
+        "windDirDominant": 92,
+        "precipTotalMm": 5.2,
+        "visibilityMinM": 2860
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 19,
+        "windDirDominant": 325,
+        "precipTotalMm": 1.4,
+        "visibilityMinM": 4440
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (15.6 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 20,
+        "windDirDominant": 105,
+        "precipTotalMm": 15.6,
+        "visibilityMinM": 1580
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas marcadas (26 kt)",
+        "Lluvia fuerte (23.6 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 10,
+        "gustPeakKt": 26,
+        "windDirDominant": 119,
+        "precipTotalMm": 23.6,
+        "visibilityMinM": 1780
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (26 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 10,
+        "gustPeakKt": 26,
+        "windDirDominant": 245,
+        "precipTotalMm": 0,
+        "visibilityMinM": 35040
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 19,
+        "windDirDominant": 94,
+        "precipTotalMm": 0.6,
+        "visibilityMinM": 8720
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 20,
+        "windDirDominant": 70,
+        "precipTotalMm": 0,
+        "visibilityMinM": 49060
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-25T05:00",
+      "endsAt": "2026-12-25T20:00",
+      "durationH": 16,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-25",
+          "hours": 16,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 9,
+      "source": "nivel",
+      "peakLevelM": 0.52
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-27T07:00",
+      "endsAt": "2026-12-28T08:00",
+      "durationH": 26,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 17,
+          "severity": 2
+        },
+        {
+          "date": "2026-12-28",
+          "hours": 9,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 8,
+      "source": "nivel",
+      "peakLevelM": 0.69
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-22T17:00",
+      "endsAt": "2026-12-22T21:00",
+      "durationH": 5,
+      "severity": 1,
+      "minVisibilityM": 1960
+    },
+    {
+      "startsAt": "2026-12-24T09:00",
+      "endsAt": "2026-12-24T10:00",
+      "durationH": 2,
+      "severity": 1,
+      "minVisibilityM": 1580
+    },
+    {
+      "startsAt": "2026-12-25T15:00",
+      "endsAt": "2026-12-25T19:00",
+      "durationH": 5,
+      "severity": 1,
+      "minVisibilityM": 1780
+    }
+  ]
+}

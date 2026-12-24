@@ -1,0 +1,191 @@
+{
+  "capturedAt": "2026-12-24T16:26:56.538Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.37
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-24",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~4 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 19,
+        "windDirDominant": 111,
+        "precipTotalMm": 1.2,
+        "visibilityMinM": 4300
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas marcadas (27 kt)",
+        "Lluvia fuerte (24.5 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 27,
+        "windDirDominant": 93,
+        "precipTotalMm": 24.5,
+        "visibilityMinM": 1040
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~8 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 24,
+        "windDirDominant": 234,
+        "precipTotalMm": 0,
+        "visibilityMinM": 34000
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 18,
+        "windDirDominant": 77,
+        "precipTotalMm": 0,
+        "visibilityMinM": 46500
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 19,
+        "windDirDominant": 61,
+        "precipTotalMm": 0,
+        "visibilityMinM": 39520
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (26 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 26,
+        "windDirDominant": 11,
+        "precipTotalMm": 0,
+        "visibilityMinM": 43780
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (8.8 mm)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 22,
+        "windDirDominant": 359,
+        "precipTotalMm": 8.8,
+        "visibilityMinM": 3040
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-25T07:00",
+      "endsAt": "2026-12-26T00:00",
+      "durationH": 18,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-25",
+          "hours": 17,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 9,
+      "source": "nivel",
+      "peakLevelM": 0.55
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-27T02:00",
+      "endsAt": "2026-12-28T04:00",
+      "durationH": 27,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 22,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 6,
+      "source": "nivel",
+      "peakLevelM": 0.74
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-30T09:00",
+      "endsAt": "2026-12-30T23:00",
+      "durationH": 15,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-30",
+          "hours": 15,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 5,
+      "source": "nivel",
+      "peakLevelM": 0.7
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-25T12:00",
+      "endsAt": "2026-12-25T17:00",
+      "durationH": 6,
+      "severity": 1,
+      "minVisibilityM": 1040
+    },
+    {
+      "startsAt": "2026-12-30T15:00",
+      "endsAt": "2026-12-30T23:00",
+      "durationH": 9,
+      "severity": 1,
+      "minVisibilityM": 3040
+    }
+  ]
+}

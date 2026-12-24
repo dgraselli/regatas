@@ -1,0 +1,203 @@
+{
+  "capturedAt": "2026-12-24T16:26:57.401Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Carmelo",
+    "lat": -33.997,
+    "lon": -58.293
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-24",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~8 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 13,
+        "windDirDominant": 142,
+        "precipTotalMm": 0,
+        "visibilityMinM": 29360
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (62 mm)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 14,
+        "windDirDominant": 50,
+        "precipTotalMm": 62,
+        "visibilityMinM": 1200
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~9 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 16,
+        "windDirDominant": 219,
+        "precipTotalMm": 0,
+        "visibilityMinM": 38280
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 13,
+        "windDirDominant": 138,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42720
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 12,
+        "windDirDominant": 65,
+        "precipTotalMm": 0,
+        "visibilityMinM": 36920
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 10,
+        "windDirDominant": 0,
+        "precipTotalMm": 0,
+        "visibilityMinM": 36880
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "level": "rojo",
+      "reasons": [
+        "Lluvia fuerte (12.6 mm)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 12,
+        "windDirDominant": 7,
+        "precipTotalMm": 12.6,
+        "visibilityMinM": 3860
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-25T05:00",
+      "endsAt": "2026-12-26T03:00",
+      "durationH": 23,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-25",
+          "hours": 19,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 7,
+      "source": "nivel",
+      "peakLevelM": 0.61
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-27T02:00",
+      "endsAt": "2026-12-28T05:00",
+      "durationH": 28,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 22,
+          "severity": 3
+        },
+        {
+          "date": "2026-12-28",
+          "hours": 6,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 7,
+      "source": "nivel",
+      "peakLevelM": 0.76
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-30T09:00",
+      "endsAt": "2026-12-30T23:00",
+      "durationH": 15,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-30",
+          "hours": 15,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 5,
+      "source": "nivel",
+      "peakLevelM": 0.68
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-25T11:00",
+      "endsAt": "2026-12-25T16:00",
+      "durationH": 6,
+      "severity": 1,
+      "minVisibilityM": 1200
+    },
+    {
+      "startsAt": "2026-12-25T20:00",
+      "endsAt": "2026-12-25T20:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3620
+    },
+    {
+      "startsAt": "2026-12-30T15:00",
+      "endsAt": "2026-12-30T15:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3860
+    }
+  ]
+}

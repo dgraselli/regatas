@@ -1,0 +1,218 @@
+{
+  "capturedAt": "2026-12-25T16:31:24.827Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Colonia",
+    "lat": -34.472,
+    "lon": -57.851
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-25",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas marcadas (27 kt)",
+        "Lluvia fuerte (20.2 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 27,
+        "windDirDominant": 65,
+        "precipTotalMm": 20.2,
+        "visibilityMinM": 2300
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (32 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 11,
+        "gustPeakKt": 32,
+        "windDirDominant": 230,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42440
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 19,
+        "windDirDominant": 124,
+        "precipTotalMm": 0,
+        "visibilityMinM": 17040
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 16,
+        "windDirDominant": 32,
+        "precipTotalMm": 0,
+        "visibilityMinM": 37780
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 18,
+        "windDirDominant": 293,
+        "precipTotalMm": 0,
+        "visibilityMinM": 40600
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas peligrosas (35 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 16,
+        "gustPeakKt": 35,
+        "windDirDominant": 136,
+        "precipTotalMm": 0.1,
+        "visibilityMinM": 31600
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas peligrosas (44 kt)",
+        "Algo de lluvia (7.8 mm)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 15,
+        "gustPeakKt": 44,
+        "windDirDominant": 167,
+        "precipTotalMm": 7.8,
+        "visibilityMinM": 4200
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-25T05:00",
+      "endsAt": "2026-12-26T08:00",
+      "durationH": 28,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-25",
+          "hours": 19,
+          "severity": 1
+        },
+        {
+          "date": "2026-12-26",
+          "hours": 9,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 9,
+      "source": "nivel",
+      "peakLevelM": 0.56
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-27T00:00",
+      "endsAt": "2026-12-28T02:00",
+      "durationH": 27,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 24,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 8,
+      "source": "nivel",
+      "peakLevelM": 0.67
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-30T19:00",
+      "endsAt": "2026-12-31T23:00",
+      "durationH": 29,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-31",
+          "hours": 24,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 11,
+      "source": "nivel",
+      "peakLevelM": 0.68
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-25T14:00",
+      "endsAt": "2026-12-25T18:00",
+      "durationH": 5,
+      "severity": 1,
+      "minVisibilityM": 2300
+    },
+    {
+      "startsAt": "2026-12-25T20:00",
+      "endsAt": "2026-12-25T20:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 2720
+    },
+    {
+      "startsAt": "2026-12-25T23:00",
+      "endsAt": "2026-12-25T23:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3800
+    },
+    {
+      "startsAt": "2026-12-26T01:00",
+      "endsAt": "2026-12-26T01:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3360
+    },
+    {
+      "startsAt": "2026-12-31T04:00",
+      "endsAt": "2026-12-31T06:00",
+      "durationH": 3,
+      "severity": 1,
+      "minVisibilityM": 2480
+    }
+  ]
+}

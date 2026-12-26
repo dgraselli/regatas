@@ -1,0 +1,198 @@
+{
+  "capturedAt": "2026-12-26T15:40:06.085Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Carmelo",
+    "lat": -33.997,
+    "lon": -58.293
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-26",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~9 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 14,
+        "windDirDominant": 229,
+        "precipTotalMm": 0,
+        "visibilityMinM": 34180
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 13,
+        "windDirDominant": 138,
+        "precipTotalMm": 0,
+        "visibilityMinM": 40960
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 12,
+        "windDirDominant": 27,
+        "precipTotalMm": 0,
+        "visibilityMinM": 38180
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 10,
+        "windDirDominant": 358,
+        "precipTotalMm": 0,
+        "visibilityMinM": 34000
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas peligrosas (35 kt)",
+        "Algo de lluvia (3.6 mm)",
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 35,
+        "windDirDominant": 174,
+        "precipTotalMm": 3.6,
+        "visibilityMinM": 4740
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 17,
+        "windDirDominant": 148,
+        "precipTotalMm": 0,
+        "visibilityMinM": 46540
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 12,
+        "windDirDominant": 168,
+        "precipTotalMm": 0,
+        "visibilityMinM": 49000
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-26T09:00",
+      "endsAt": "2026-12-26T14:00",
+      "durationH": 6,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2026-12-26",
+          "hours": 6,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 8,
+      "source": "nivel",
+      "peakLevelM": 0.46
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-26T20:00",
+      "endsAt": "2026-12-28T03:00",
+      "durationH": 32,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 24,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 7,
+      "source": "nivel",
+      "peakLevelM": 0.72
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-30T04:00",
+      "endsAt": "2026-12-31T15:00",
+      "durationH": 36,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-30",
+          "hours": 20,
+          "severity": 3
+        },
+        {
+          "date": "2026-12-31",
+          "hours": 16,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 10,
+      "source": "nivel",
+      "peakLevelM": 1.05
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2027-01-01T04:00",
+      "endsAt": "2027-01-01T23:00",
+      "durationH": 20,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2027-01-01",
+          "hours": 20,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 5,
+      "source": "nivel",
+      "peakLevelM": 0.94
+    }
+  ],
+  "fog": []
+}

@@ -1,0 +1,189 @@
+{
+  "capturedAt": "2026-12-27T16:06:46.319Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.37
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-27",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 18,
+        "windDirDominant": 150,
+        "precipTotalMm": 0,
+        "visibilityMinM": 46500
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 19,
+        "windDirDominant": 47,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42500
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 23,
+        "windDirDominant": 359,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42460
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "level": "rojo",
+      "reasons": [
+        "Ráfagas peligrosas (37 kt)",
+        "Algo de lluvia (4 mm)",
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 9,
+        "gustPeakKt": 37,
+        "windDirDominant": 161,
+        "precipTotalMm": 4,
+        "visibilityMinM": 1900
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 22,
+        "windDirDominant": 45,
+        "precipTotalMm": 0,
+        "visibilityMinM": 46760
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (25 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 25,
+        "windDirDominant": 59,
+        "precipTotalMm": 0,
+        "visibilityMinM": 51840
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 22,
+        "windDirDominant": 53,
+        "precipTotalMm": 0,
+        "visibilityMinM": 47420
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-27T00:00",
+      "endsAt": "2026-12-28T03:00",
+      "durationH": 28,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2026-12-27",
+          "hours": 24,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 6,
+      "source": "nivel",
+      "peakLevelM": 0.73
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-30T08:00",
+      "endsAt": "2027-01-01T01:00",
+      "durationH": 42,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-30",
+          "hours": 16,
+          "severity": 3
+        },
+        {
+          "date": "2026-12-31",
+          "hours": 24,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 6,
+      "source": "nivel",
+      "peakLevelM": 1.07
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2027-01-02T04:00",
+      "endsAt": "2027-01-02T10:00",
+      "durationH": 7,
+      "severity": 1,
+      "days": [
+        {
+          "date": "2027-01-02",
+          "hours": 7,
+          "severity": 1
+        }
+      ],
+      "avgWindKt": 6,
+      "source": "nivel",
+      "peakLevelM": 0.47
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2026-12-30T11:00",
+      "endsAt": "2026-12-30T11:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 1900
+    }
+  ]
+}

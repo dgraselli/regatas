@@ -18,8 +18,13 @@ const nextConfig = {
   images: { unoptimized: true },
   // Genera /ruta/index.html (rutas robustas en GitHub Pages).
   trailingSlash: true,
-  // Disponible en el cliente: basePath (service worker) y versión (UI + feedback).
-  env: { NEXT_PUBLIC_BASE_PATH: basePath, NEXT_PUBLIC_APP_VERSION: pkg.version },
+  // Disponible en el cliente: basePath (service worker), versión (UI + feedback) y
+  // fecha de build (= fecha de publicación del deploy, se muestra como hint en el pie).
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+    NEXT_PUBLIC_APP_VERSION: pkg.version,
+    NEXT_PUBLIC_BUILD_DATE: new Date().toISOString(),
+  },
 };
 
 export default nextConfig;

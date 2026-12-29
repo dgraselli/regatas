@@ -2,13 +2,12 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { Providers } from './providers';
 import { NavBar } from '@/components/common/NavBar';
-import { BetaBanner } from '@/components/common/BetaBanner';
 import { MockBanner } from '@/components/common/MockBanner';
 import { UpdateBanner } from '@/components/common/UpdateBanner';
 import { Analytics } from '@/components/common/Analytics';
 import { FeedbackButton } from '@/components/common/FeedbackButton';
 import { WelcomeModal } from '@/components/common/WelcomeModal';
-import { APP_VERSION } from '@/lib/version';
+import { APP_VERSION, PUBLISHED_AT } from '@/lib/version';
 
 const SITE_URL = 'https://regatas.com.ar';
 
@@ -104,26 +103,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="min-h-screen flex flex-col">
             {/* Versión nueva publicada mientras la app ya estaba abierta */}
             <UpdateBanner />
-            {/* TEMPORAL — quitar al salir de etapa de pruebas. Va arriba de todo. */}
-            <BetaBanner />
             <NavBar />
             {/* Solo aparece cuando se corre con datos de ejemplo (mocks) */}
             <MockBanner />
             <main className="flex-1 mx-auto w-full max-w-4xl px-4 py-6">{children}</main>
             <footer className="text-center text-xs text-slate-400 py-6 space-y-1">
+              <p className="mx-auto flex max-w-2xl items-center justify-center gap-1.5 font-medium text-amber-700">
+                <span aria-hidden>⚠️</span>
+                App orientativa — verificá siempre el pronóstico oficial antes de salir.
+              </p>
               <p className="mx-auto max-w-2xl">
                 <strong>Regatas</strong> — pronóstico de navegación a vela en el Río de la
                 Plata: semáforo de navegabilidad por día, alertas de sudestada y bajante,
                 niebla y planificador de cruce a Colonia y Montevideo. Para veleristas de
                 Argentina y Uruguay.
               </p>
-              <p>
-                Datos: Open-Meteo · INA · SHN. Estimaciones orientativas — verificá siempre
-                el pronóstico oficial antes de navegar.
-              </p>
+              <p>Datos: Open-Meteo · INA · SHN.</p>
               <p>
                 <FeedbackButton /> · v{APP_VERSION}
               </p>
+              {PUBLISHED_AT && <p className="text-slate-300">Publicado el {PUBLISHED_AT}</p>}
             </footer>
           </div>
         </Providers>

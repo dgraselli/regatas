@@ -40,7 +40,12 @@ reconstruir.
   vía TanStack Query (`src/app/providers.tsx`). **Si cambia la FORMA de esos datos**
   (campos nuevos en `ForecastBundle`, `DayScore`, `CrossingPlan`/`DepartureCandidate`),
   hay que **subir el `buster`** (`schema-N`) o la app crashea sirviendo caché viejo. Pasó
-  varias veces. Valor actual: `schema-17`.
+  varias veces. Valor actual: `schema-18`. **La key de localStorage se separa por modo**
+  (`regatas-cache` real / `regatas-cache-mock` con mocks), así que alternar
+  `NEXT_PUBLIC_USE_MOCKS` entre corridas ya **no** mezcla el pronóstico del mock con el
+  real. (Antes sí: el caché del mock se servía como real hasta revalidar; si ves datos
+  que parecen del mock con `USE_MOCKS=false`, revisá que no sea caché viejo previo a este
+  cambio: limpiá `localStorage` o hard-reload.)
 - **Git:** se trabaja y pushea en `main`. El usuario pidió **consultar antes de commitear o
   pushear** (no hacerlo automáticamente). `run.sh` y `validar_pronostico.txt` van sin trackear.
 

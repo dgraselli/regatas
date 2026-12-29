@@ -38,7 +38,7 @@ export const SCORING = {
 };
 // Mirror de SURGE (src/lib/config/boat.ts): por nivel del mar filtrado; viento sólo de respaldo.
 export const SURGE = {
-  seaLevelHighM: 0.45, seaLevelLowM: -0.15, seaLevelHighSevM: [0.6, 0.75], seaLevelLowSevM: [-0.2, -0.35], seaLevelMinHours: 3, dayMinHours: 6,
+  seaLevelHighM: 0.45, seaLevelLowM: -0.15, seaLevelHighSevM: [0.6, 0.75], seaLevelLowSevM: [-0.2, -0.35], seaLevelMinHours: 3, dayMinHours: 6, minAlertSeverity: 2,
   sudestadaSector: [150, 210], bajanteSector: [292, 22], minWindKt: 10, minHours: 6,
 };
 export const DAYLIGHT = { sunriseHour: 7, sunsetHour: 19 };
@@ -198,7 +198,8 @@ export function detectSurge(hourly, t = SURGE) {
       const alta = run.type === 'sudestada', peak = alta ? Math.max(...lv) : Math.min(...lv);
       const [s2, s3] = alta ? t.seaLevelHighSevM : t.seaLevelLowSevM;
       const sevOf = (v) => { const past = (c) => (alta ? v >= c : v <= c); return past(s3) ? 3 : past(s2) ? 2 : 1; };
-      alerts.push({ type: run.type, startsAt: sl[0].time, endsAt: sl[sl.length - 1].time, durationH: dur, severity: sevOf(peak), days: splitDays(sl, (k) => sevOf(lv[k]), t),
+      const sev = sevOf(peak); if (sev < t.minAlertSeverity) continue;
+      alerts.push({ type: run.type, startsAt: sl[0].time, endsAt: sl[sl.length - 1].time, durationH: dur, severity: sev, days: splitDays(sl, (k) => sevOf(lv[k]), t),
         avgWindKt: Math.round(sl.reduce((s, p) => s + p.windKt, 0) / dur), source: 'nivel', peakLevelM: Math.round(peak * 100) / 100 });
     }
     return alerts;
@@ -210,6 +211,7 @@ export function detectSurge(hourly, t = SURGE) {
     const avg = sl.reduce((s, p) => s + p.windKt, 0) / dur;
     const strong = avg >= 18, long = dur >= 12;
     const sev = strong && long ? 3 : strong || long ? 2 : 1;
+    if (sev < t.minAlertSeverity) continue;
     alerts.push({ type: run.type, startsAt: sl[0].time, endsAt: sl[sl.length - 1].time, durationH: dur, severity: sev, days: splitDays(sl, () => sev, t), avgWindKt: Math.round(avg), source: 'viento' });
   }
   return alerts;

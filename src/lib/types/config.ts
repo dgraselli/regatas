@@ -83,6 +83,13 @@ export interface SurgeThresholds {
   seaLevelLowSevM: [number, number];
   /** Horas mínimas por encima/debajo del umbral para alertar. */
   seaLevelMinHours: number;
+  /**
+   * Severidad mínima (1 leve · 2 marcada · 3 severa) para EMITIR una alerta. Con 2,
+   * los apartamientos chicos (leve) se detectan pero no se muestran: en la validación
+   * contra los mareógrafos (jun–dic 2026) el río supera el corte leve ~16 % de los días
+   * pero el marcada solo ~7 %, así que leve hacía que el cartel pareciera permanente.
+   */
+  minAlertSeverity: 1 | 2 | 3;
   /** Horas mínimas del evento dentro de un día para que ese día cuente como afectado. */
   dayMinHours: number;
   /** Respaldo por viento: sector de sudestada [min, max] en grados. */

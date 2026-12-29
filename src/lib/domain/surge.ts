@@ -137,6 +137,8 @@ function fromSeaLevel(hourly: HourlyPoint[], filtered: (number | null)[], t: Sur
       return beyond(sev3) ? 3 : beyond(sev2) ? 2 : 1;
     };
     const severity = sevOf(peak);
+    // Los apartamientos chicos (leve) se detectan pero no se avisan: ver minAlertSeverity.
+    if (severity < t.minAlertSeverity) continue;
     const days = splitDays(slice, (k) => sevOf(levels[k]), t);
     const anomalyM = Math.round(levelToAnomalyM(peak) * 10) / 10;
     const avgWindKt = slice.reduce((s, p) => s + p.windKt, 0) / durationH;
@@ -185,6 +187,8 @@ function fromWind(hourly: HourlyPoint[], t: SurgeThresholds): SurgeAlert[] {
     if (durationH < t.minHours) continue;
     const avgWindKt = slice.reduce((s, p) => s + p.windKt, 0) / durationH;
     const severity = windSeverity(durationH, avgWindKt);
+    // El respaldo por viento es flojo (confianza 0.5); un leve acá es puro ruido.
+    if (severity < t.minAlertSeverity) continue;
     const days = splitDays(slice, () => severity, t);
     const alta = run.type === 'sudestada';
     alerts.push({

@@ -77,12 +77,12 @@ describe('surge por nivel del mar', () => {
     expect(detectSurge(hours(48, { wind: 25, dir: 170, sea: () => 0.15 }))).toHaveLength(0);
   });
 
-  it('la severidad crece con el pico', () => {
+  it('solo avisa desde marcada; el leve se detecta pero no se emite', () => {
     const at = (m: number) =>
-      detectSurge(hours(96, { wind: 10, dir: 170, sea: tide((i) => (i >= 36 && i < 60 ? m : 0.15)) }))[0];
-    expect(at(0.5).severity).toBe(1);
-    expect(at(0.65).severity).toBe(2);
-    expect(at(0.85).severity).toBe(3);
+      detectSurge(hours(96, { wind: 10, dir: 170, sea: tide((i) => (i >= 36 && i < 60 ? m : 0.15)) }));
+    expect(at(0.5)).toHaveLength(0); // leve: por debajo de minAlertSeverity, no alerta
+    expect(at(0.65)[0].severity).toBe(2); // marcada
+    expect(at(0.85)[0].severity).toBe(3); // severa
   });
 
   it('severidad por día: la punta del evento no hereda el pico', () => {
@@ -98,8 +98,9 @@ describe('surge por nivel del mar', () => {
   });
 
   it('un día con pocas horas del evento no cuenta', () => {
-    // Evento de la hora 30 a la 49 (UTC = fecha local del eje): 18-19 jun + 2 h del 20.
-    const mean = (i: number) => (i >= 34 && i < 46 ? 0.8 : 0.15);
+    // Plateau de 12 h (pico "marcada", para que el evento se emita) cuya cola cruza a
+    // medianoche: el día siguiente queda con pocas horas y no debe contar.
+    const mean = (i: number) => (i >= 34 && i < 46 ? 1.2 : 0.15);
     const [a] = detectSurge(hours(96, { wind: 10, dir: 170, sea: tide(mean) }));
     const byDate = new Map<string, number>();
     for (let t = Date.parse(a.startsAt + 'Z'); t <= Date.parse(a.endsAt + 'Z'); t += 3_600_000) {
@@ -126,19 +127,26 @@ describe('surge por nivel del mar', () => {
 });
 
 describe('surge por viento (respaldo sin nivel)', () => {
-  it('detecta sudestada con viento del S-SSE sostenido', () => {
-    const alerts = detectSurge(hours(10, { wind: 14, dir: 170 }));
+  it('detecta sudestada con viento del S-SSE sostenido (≥12 h = marcada)', () => {
+    // 12 h ya es "marcada" (severidad 2); con menos sería leve y no se emite.
+    const alerts = detectSurge(hours(12, { wind: 14, dir: 170 }));
     expect(alerts).toHaveLength(1);
     expect(alerts[0].type).toBe('sudestada');
     expect(alerts[0].source).toBe('viento');
-    expect(alerts[0].durationH).toBe(10);
+    expect(alerts[0].durationH).toBe(12);
+    expect(alerts[0].severity).toBeGreaterThanOrEqual(2);
     expect(alerts[0].confidence).toBeLessThan(0.6);
   });
 
-  it('detecta bajante con viento NW sostenido', () => {
-    const alerts = detectSurge(hours(8, { wind: 12, dir: 315 }));
+  it('detecta bajante con viento NW sostenido (≥12 h)', () => {
+    const alerts = detectSurge(hours(12, { wind: 12, dir: 315 }));
     expect(alerts).toHaveLength(1);
     expect(alerts[0].type).toBe('bajante');
+  });
+
+  it('un evento de viento corto (leve) no se emite', () => {
+    // 8 h de viento flojo-moderado = severidad 1: se detecta pero no alerta.
+    expect(detectSurge(hours(8, { wind: 14, dir: 170 }))).toHaveLength(0);
   });
 
   it('no dispara si el viento es flojo', () => {

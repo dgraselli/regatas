@@ -83,6 +83,14 @@ export const SURGE: SurgeThresholds = {
   seaLevelLowSevM: [-0.2, -0.35],
   seaLevelMinHours: 3,
   /**
+   * Solo se avisa desde "marcada" (2). El evento "leve" se detecta (sigue en el
+   * análisis y en la validación) pero no genera cartel: contra los mareógrafos
+   * (jun–dic 2026, estaciones del Plata) el río pasa el corte leve ~16 % de los días
+   * y el marcada ~7 %, así que leve hacía parecer la sudestada permanente. Al subir
+   * a 2 la frecuencia del aviso baja de ~1 cada 6 días a ~1 cada 2 semanas.
+   */
+  minAlertSeverity: 2,
+  /**
    * Un día cuenta como afectado si el evento lo cubre ≥ 6 h. Validado contra el
    * mareógrafo (oct–nov 2026): pintar cada día que el evento tocaba, con la
    * severidad del pico, daba 8 de 35 días en alerta con el agua < +0.3 m (las

@@ -139,10 +139,41 @@ export default function MareasPage() {
               ? 'Nivel estimado con el pronóstico del río (Open-Meteo) corregido y anclado a lo medido en la estación, contra tu rango seguro. Error típico ~0.2 m: tomalo como aviso, no como certeza.'
               : 'Cuánto se aparta el río de lo normal en los próximos 7 días, con umbrales iguales para todos (no mira tu amarra). Cargá los niveles seguros de tu amarra en Perfil para que el aviso sea contra tu rango.'}
           </p>
+          {!alerts.fromMooring && (
+            <p className="text-xs text-slate-400">
+              La intensidad (<span className="font-medium">marcada</span> →{' '}
+              <span className="font-medium">severa</span>) indica <strong>cuánto</strong> sube o
+              baja el río, no la probabilidad. Los apartamientos chicos no se avisan.
+            </p>
+          )}
           {alerts.surge.length > 0 ? (
             alerts.surge.map((a, i) => <AlertBanner key={i} alert={a} />)
           ) : (
             <NoAlerts mooring={alerts.fromMooring} />
+          )}
+          {alerts.surge.length > 0 && (
+            <p className="text-xs text-slate-400">
+              Es un pronóstico de modelo (Open-Meteo), orientativo. Ante una alerta fuerte,
+              confirmá con el{' '}
+              <a
+                href="https://www.smn.gob.ar/alertas"
+                target="_blank"
+                rel="noreferrer"
+                className="text-mar-600 underline hover:text-mar-700"
+              >
+                aviso del SMN ↗
+              </a>{' '}
+              o el pronóstico de altura del Río de la Plata del{' '}
+              <a
+                href="https://www.hidro.gob.ar"
+                target="_blank"
+                rel="noreferrer"
+                className="text-mar-600 underline hover:text-mar-700"
+              >
+                SHN ↗
+              </a>
+              .
+            </p>
           )}
         </section>
       )}

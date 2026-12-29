@@ -10,6 +10,18 @@ const STYLES: Record<number, string> = {
   3: 'bg-red-50 border-red-300 text-red-900',
 };
 
+/**
+ * Intensidad = cuánto se aparta el río de lo normal (NO es probabilidad). Reemplaza al
+ * viejo "confianza 85%", que era un número fijo y daba una falsa idea de probabilidad
+ * calibrada. Para los avisos de amarra no se muestra badge (su mensaje ya dice el nivel
+ * estimado contra el rango seguro).
+ */
+const INTENSITY: Record<number, { label: string; cls: string }> = {
+  1: { label: 'leve', cls: 'bg-amber-100 text-amber-800' },
+  2: { label: 'marcada', cls: 'bg-orange-100 text-orange-900' },
+  3: { label: 'severa', cls: 'bg-red-100 text-red-900' },
+};
+
 function icon(type: SurgeAlert['type']) {
   return type === 'sudestada' ? '🌊⬆️' : '🏜️⬇️';
 }
@@ -20,15 +32,21 @@ function title(alert: SurgeAlert) {
 }
 
 export function AlertBanner({ alert }: { alert: SurgeAlert }) {
+  const intensity = INTENSITY[alert.severity];
   return (
     <div className={`rounded-lg border px-4 py-3 ${STYLES[alert.severity]}`}>
       <div className="flex items-center justify-between gap-2">
         <span className={`font-semibold ${alert.source === 'amarra' ? '' : 'capitalize'}`}>
           {icon(alert.type)} {title(alert)}
         </span>
-        <span className="text-xs opacity-80">
-          confianza {Math.round(alert.confidence * 100)}%
-        </span>
+        {alert.source !== 'amarra' && intensity && (
+          <span
+            className={`rounded px-1.5 py-0.5 text-xs font-medium ${intensity.cls}`}
+            title="Intensidad: cuánto se aparta el río de lo normal (no es la probabilidad)"
+          >
+            {intensity.label}
+          </span>
+        )}
       </div>
       <p className="text-sm mt-1">{alert.message}</p>
       <p className="text-xs mt-2 opacity-80">
@@ -38,7 +56,7 @@ export function AlertBanner({ alert }: { alert: SurgeAlert }) {
           ? 'nivel estimado en tu amarra contra tu rango seguro'
           : alert.source === 'nivel'
             ? 'según el nivel del río pronosticado (no mira tu amarra)'
-            : `sólo por viento (sin nivel del río) · viento medio ${alert.avgWindKt} kt`}
+            : `estimación floja: solo por viento, sin nivel del río · viento medio ${alert.avgWindKt} kt`}
       </p>
     </div>
   );

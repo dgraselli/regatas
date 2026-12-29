@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
 import { createSyncStoragePersister } from '@tanstack/query-sync-storage-persister';
 import { ProfileProvider } from '@/lib/profile/ProfileContext';
+import { USE_MOCKS } from '@/lib/services/http';
 
 /**
  * Provee React Query con persistencia en localStorage para que el último
@@ -32,10 +33,18 @@ export function Providers({ children }: { children: ReactNode }) {
       }),
   );
 
+  // La key se separa por modo: con mocks (dev/CI) va a `regatas-cache-mock` y con
+  // datos reales a `regatas-cache`. Si no, al alternar NEXT_PUBLIC_USE_MOCKS entre
+  // corridas el pronóstico del mock queda en localStorage y la app lo sirve como si
+  // fuera real hasta que revalida (y al revés). Datos reales conservan la key vieja
+  // para no desalojar el caché de los usuarios ya desplegados.
   const [persister] = useState(() =>
     typeof window === 'undefined'
       ? null
-      : createSyncStoragePersister({ storage: window.localStorage, key: 'regatas-cache' }),
+      : createSyncStoragePersister({
+          storage: window.localStorage,
+          key: USE_MOCKS ? 'regatas-cache-mock' : 'regatas-cache',
+        }),
   );
 
   // Registrar el service worker para PWA.
@@ -66,7 +75,7 @@ export function Providers({ children }: { children: ReactNode }) {
       // que si no se lo desaloja el usuario sigue viendo el dato viejo hasta que
       // venza el staleTime. Pasó con `dayWindow`, que guardaba el nivel de anoche
       // y disparaba un falso "la estación puede estar caída".
-      persistOptions={{ persister, buster: 'schema-17' }}
+      persistOptions={{ persister, buster: 'schema-18' }}
     >
       <ProfileProvider>{children}</ProfileProvider>
     </PersistQueryClientProvider>

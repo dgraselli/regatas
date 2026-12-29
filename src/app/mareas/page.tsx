@@ -163,14 +163,14 @@ export default function MareasPage() {
               >
                 aviso del SMN ↗
               </a>{' '}
-              o el pronóstico de altura del Río de la Plata del{' '}
+              o el{' '}
               <a
-                href="https://www.hidro.gob.ar"
+                href="https://www.hidro.gob.ar/oceanografia/AACRIOPLA.asp"
                 target="_blank"
                 rel="noreferrer"
                 className="text-mar-600 underline hover:text-mar-700"
               >
-                SHN ↗
+                aviso de crecida del Río de la Plata (SHN) ↗
               </a>
               .
             </p>

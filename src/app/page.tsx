@@ -7,6 +7,7 @@ import { useWaterLevel } from '@/lib/hooks/useWaterLevel';
 import { useWaterAlerts } from '@/lib/hooks/useWaterAlerts';
 import { useMetarObservation } from '@/lib/hooks/useMetarObservation';
 import { useCarpStation } from '@/lib/hooks/useCarpStation';
+import { nearestCarpStation } from '@/lib/services/carp';
 import { Onboarding } from '@/components/common/Onboarding';
 import { useProfile } from '@/lib/profile/ProfileContext';
 import { ForecastStrip } from '@/components/dashboard/ForecastStrip';
@@ -38,6 +39,18 @@ export default function DashboardPage() {
   const metar = useMetarObservation(activeLocation);
   const [carpStation, setCarpStation] = useState('norden');
   const carp = useCarpStation(carpStation);
+  // El CARP sigue al lugar elegido: muestra la estación de la CARP más cercana.
+  // El selector del widget lo cambia a mano; la elección manual queda hasta el
+  // próximo cambio de lugar.
+  const locId = activeLocation?.id;
+  const locLat = activeLocation?.lat;
+  const locLon = activeLocation?.lon;
+  useEffect(() => {
+    if (locLat != null && locLon != null) {
+      setCarpStation(nearestCarpStation(locLat, locLon));
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [locId, locLat, locLon]);
   const { data, isLoading, isError, isFetching, error, refetch } = useForecast(
     activeLocation,
     profile.caution,

@@ -1,19 +1,43 @@
 import { getJson, USE_MOCKS } from '@/lib/services/http';
 import { mockCarpStation } from '@/mocks/handlers';
+import { haversineNm } from '@/lib/domain/geo';
 
 /**
  * Estaciones de la CARP disponibles en el Worker (`/carp/<key>`). El id interno (p1)
- * lo resuelve el Worker; acá solo va la clave de ruta, el rótulo y dónde está.
+ * lo resuelve el Worker; acá van la clave de ruta, el rótulo, dónde está y sus
+ * coordenadas (para elegir la más cercana al lugar del usuario).
  * Norden primero: es la de mitad de río, la más representativa de "cómo está afuera".
+ *
+ * OJO Norden: la CARP lo rotula "mitad de río" pero su telemetría la alimenta el sensor
+ * de Colonia (ver worker/metar.js), así que su posición exacta es incierta. Lo ubicamos
+ * mid-río del Plata superior —lo que representa— para que los lugares de la costa
+ * argentina (Buenos Aires, La Plata) lo tomen como "lo de afuera".
  */
 export const CARP_STATIONS = [
-  { key: 'norden', label: 'Piloto Norden', where: 'medio del Río de la Plata' },
-  { key: 'colonia', label: 'Colonia', where: 'Puerto de Colonia' },
-  { key: 'carmelo', label: 'Carmelo', where: 'Puerto de Carmelo' },
-  { key: 'conchillas', label: 'Conchillas', where: 'Puerto de Conchillas' },
+  { key: 'norden', label: 'Piloto Norden', where: 'medio del Río de la Plata', lat: -34.8, lon: -58.0 },
+  { key: 'colonia', label: 'Colonia', where: 'Puerto de Colonia', lat: -34.47, lon: -57.84 },
+  { key: 'carmelo', label: 'Carmelo', where: 'Puerto de Carmelo', lat: -33.997, lon: -58.293 },
+  { key: 'conchillas', label: 'Conchillas', where: 'Puerto de Conchillas', lat: -34.18, lon: -58.05 },
 ] as const;
 
 export type CarpStationKey = (typeof CARP_STATIONS)[number]['key'];
+
+/**
+ * Estación de la CARP más cercana a un punto (lat/lon). Se usa para que el CARP del
+ * panel siga al lugar elegido; el usuario igual puede cambiarla a mano.
+ */
+export function nearestCarpStation(lat: number, lon: number): CarpStationKey {
+  let best: (typeof CARP_STATIONS)[number] = CARP_STATIONS[0];
+  let bestNm = Infinity;
+  for (const s of CARP_STATIONS) {
+    const nm = haversineNm(lat, lon, s.lat, s.lon);
+    if (nm < bestNm) {
+      bestNm = nm;
+      best = s;
+    }
+  }
+  return best.key;
+}
 
 /**
  * Telemetría OBSERVADA (no pronóstico) del Piloto Norden, vía el Cloudflare Worker

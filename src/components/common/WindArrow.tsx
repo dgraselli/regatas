@@ -5,7 +5,16 @@ import { compass } from '@/lib/format';
  * `deg` es la dirección DESDE la que viene (convención meteorológica),
  * por eso la flecha apunta a deg+180.
  */
-export function WindArrow({ deg, className = '' }: { deg: number; className?: string }) {
+export function WindArrow({
+  deg,
+  className = '',
+  showLabel = true,
+}: {
+  deg: number;
+  className?: string;
+  /** Si es false, dibuja solo la flecha (sin el rótulo de rumbo al lado). */
+  showLabel?: boolean;
+}) {
   return (
     <span className={`inline-flex items-center gap-1 ${className}`} title={`Viento del ${compass(deg)}`}>
       <svg
@@ -18,7 +27,7 @@ export function WindArrow({ deg, className = '' }: { deg: number; className?: st
       >
         <path d="M12 2 L18 20 L12 16 L6 20 Z" fill="currentColor" />
       </svg>
-      <span className="text-xs text-slate-500">{compass(deg)}</span>
+      {showLabel && <span className="text-xs text-slate-500">{compass(deg)}</span>}
     </span>
   );
 }

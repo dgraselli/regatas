@@ -52,8 +52,8 @@ export function MetarObservation({
   const humid = o.spreadC != null && o.spreadC <= 2; // aire casi saturado = propenso a niebla
 
   return (
-    <Card className={`p-4 ${meta.border}`}>
-      <div className="text-xs font-medium text-slate-500">🛬 Visibilidad observada ahora</div>
+    <Card className={`p-4 h-full ${meta.border}`}>
+      <div className="text-xs font-medium text-slate-500">🛬 Visibilidad</div>
       <div className="mt-1 flex flex-wrap items-baseline gap-x-2 gap-y-1">
         <span className="text-2xl font-semibold text-slate-800">{fmtVis(o.visibilityM)}</span>
         <span className={`rounded px-1.5 py-0.5 text-xs font-medium ${meta.cls}`}>{meta.label}</span>

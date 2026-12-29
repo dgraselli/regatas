@@ -14,8 +14,7 @@ import { HourlyWindChart } from '@/components/dashboard/HourlyWindChart';
 import { HourlyWaveChart } from '@/components/dashboard/HourlyWaveChart';
 import { TrafficLight } from '@/components/dashboard/TrafficLight';
 import { TideSummary } from '@/components/dashboard/TideSummary';
-import { MetarObservation } from '@/components/dashboard/MetarObservation';
-import { CarpObservation } from '@/components/dashboard/CarpObservation';
+import { ObservedNow } from '@/components/dashboard/ObservedNow';
 import { MetodologiaPanel } from '@/components/dashboard/MetodologiaPanel';
 import { LocationPicker } from '@/components/common/LocationPicker';
 import { LocateButton } from '@/components/common/LocateButton';
@@ -141,104 +140,109 @@ export default function DashboardPage() {
 
       {data && (
         <>
-          <StaleForecastNotice
-            fetchedAt={data.bundle.fetchedAt}
-            isError={isError}
-            isFetching={isFetching}
+          {/* OBSERVADO AHORA: primero de todo. Veredicto "¿está para navegar ahora?"
+              según lo medido + los dos widgets (CARP y visibilidad) lado a lado. Es el
+              presente; no entra al semáforo del pronóstico. */}
+          <ObservedNow
+            carp={carp.data ?? undefined}
+            metar={metar.data ?? undefined}
+            caution={profile.caution}
+            station={carpStation}
+            onStationChange={setCarpStation}
           />
 
-          <TideSummary
-            status={water.data}
-            hourly={data.bundle.hourly}
-            surge={water_.surge}
-            safeMinM={activeLocation.safeLevelMinM}
-            safeMaxM={activeLocation.safeLevelMaxM}
-            timezone={activeLocation.timezone}
-          />
+          {/* PRONÓSTICO: los próximos días, el semáforo y el detalle. */}
+          <section className="space-y-6">
+            <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+              Pronóstico
+              <span className="ml-1 font-normal normal-case tracking-normal text-slate-400">
+                · próximos días
+              </span>
+            </h2>
 
-          {/* La niebla PRONOSTICADA ya se ve en la tarjeta de cada día (ícono +
-              visibilidad mínima) y en /alertas; acá solo va la visibilidad
-              OBSERVADA (METAR), que es dato medido y sí importa para el hoy. */}
-          {metar.data && <MetarObservation status={metar.data} caution={profile.caution} />}
-
-          {/* Viento y marea OBSERVADOS de la CARP (Norden en medio del río + los
-              puertos de la costa NE): dato medido "de ahora", referencia regional,
-              con selector de estación. No entra al semáforo. */}
-          {carp.data && (
-            <CarpObservation
-              status={carp.data}
-              station={carpStation}
-              onStationChange={setCarpStation}
+            <StaleForecastNotice
+              fetchedAt={data.bundle.fetchedAt}
+              isError={isError}
+              isFetching={isFetching}
             />
-          )}
 
-          {/* Todos los días del pronóstico guardado ya pasaron: avisar en vez de
-              mostrar un panel vacío sin explicación. */}
-          {allDaysStale &&
-            (isFetching ? (
-              <Loading label="Recuperando información del clima…" />
-            ) : (
-              <div
-                role="alert"
-                className="rounded-lg border border-amber-300 bg-amber-100 px-4 py-3 text-sm text-amber-900"
-              >
-                <p className="font-semibold flex items-center gap-2">
-                  <span aria-hidden>⚠️</span>
-                  El pronóstico guardado quedó desactualizado
-                </p>
-                <p className="mt-1">
-                  No se pudo obtener uno nuevo. Revisá tu conexión y recargá la página.
-                </p>
-              </div>
-            ))}
+            <TideSummary
+              status={water.data}
+              hourly={data.bundle.hourly}
+              surge={water_.surge}
+              safeMinM={activeLocation.safeLevelMinM}
+              safeMaxM={activeLocation.safeLevelMaxM}
+              timezone={activeLocation.timezone}
+            />
 
-          <ForecastStrip
-            days={days}
-            selectedDate={activeDate}
-            onSelect={setSelectedDate}
-            fogYellowM={fogThresholds.fogYellowM}
-            fogRedM={fogThresholds.fogRedM}
-          />
+            {/* Todos los días del pronóstico guardado ya pasaron: avisar en vez de
+                mostrar un panel vacío sin explicación. */}
+            {allDaysStale &&
+              (isFetching ? (
+                <Loading label="Recuperando información del clima…" />
+              ) : (
+                <div
+                  role="alert"
+                  className="rounded-lg border border-amber-300 bg-amber-100 px-4 py-3 text-sm text-amber-900"
+                >
+                  <p className="font-semibold flex items-center gap-2">
+                    <span aria-hidden>⚠️</span>
+                    El pronóstico guardado quedó desactualizado
+                  </p>
+                  <p className="mt-1">
+                    No se pudo obtener uno nuevo. Revisá tu conexión y recargá la página.
+                  </p>
+                </div>
+              ))}
 
-          {selectedDay && (
-            <Card>
-              <CardHeader
-                title={formatDate(selectedDay.date)}
-                subtitle={`Viento ~${selectedDay.metrics.windMedianKt} kt · ráfagas hasta ${selectedDay.metrics.gustPeakKt} kt`}
-                right={<TrafficLight level={selectedDay.level} />}
-              />
-              <div className="px-4 pb-4 pt-3">
-                <ul className="mb-4 space-y-1">
-                  {selectedDay.reasons.map((r, i) => (
-                    <li key={i} className="text-sm text-slate-600 flex gap-2">
-                      <span aria-hidden className="w-4 shrink-0 text-center">
-                        {reasonIcon(r)}
-                      </span>
-                      {r}
-                    </li>
-                  ))}
-                </ul>
-                <HourlyWindChart
-                  points={hoursOfDay}
-                  caution={profile.caution}
-                  lowWindKt={profile.lowWindKt}
-                  location={{ lat: activeLocation.lat, lon: activeLocation.lon }}
-                  now={nowLocal}
+            <ForecastStrip
+              days={days}
+              selectedDate={activeDate}
+              onSelect={setSelectedDate}
+              fogYellowM={fogThresholds.fogYellowM}
+              fogRedM={fogThresholds.fogRedM}
+            />
+
+            {selectedDay && (
+              <Card>
+                <CardHeader
+                  title={formatDate(selectedDay.date)}
+                  subtitle={`Viento ~${selectedDay.metrics.windMedianKt} kt · ráfagas hasta ${selectedDay.metrics.gustPeakKt} kt`}
+                  right={<TrafficLight level={selectedDay.level} />}
                 />
-                {hoursOfDay.some((p) => p.waveHeightM != null) && (
-                  <div className="mt-4 border-t border-slate-100 pt-3">
-                    <p className="mb-1 text-xs font-medium text-slate-500">🌊 Oleaje</p>
-                    <HourlyWaveChart
-                      points={hoursOfDay}
-                      caution={profile.caution}
-                      location={{ lat: activeLocation.lat, lon: activeLocation.lon }}
-                      now={nowLocal}
-                    />
-                  </div>
-                )}
-              </div>
-            </Card>
-          )}
+                <div className="px-4 pb-4 pt-3">
+                  <ul className="mb-4 space-y-1">
+                    {selectedDay.reasons.map((r, i) => (
+                      <li key={i} className="text-sm text-slate-600 flex gap-2">
+                        <span aria-hidden className="w-4 shrink-0 text-center">
+                          {reasonIcon(r)}
+                        </span>
+                        {r}
+                      </li>
+                    ))}
+                  </ul>
+                  <HourlyWindChart
+                    points={hoursOfDay}
+                    caution={profile.caution}
+                    lowWindKt={profile.lowWindKt}
+                    location={{ lat: activeLocation.lat, lon: activeLocation.lon }}
+                    now={nowLocal}
+                  />
+                  {hoursOfDay.some((p) => p.waveHeightM != null) && (
+                    <div className="mt-4 border-t border-slate-100 pt-3">
+                      <p className="mb-1 text-xs font-medium text-slate-500">🌊 Oleaje</p>
+                      <HourlyWaveChart
+                        points={hoursOfDay}
+                        caution={profile.caution}
+                        location={{ lat: activeLocation.lat, lon: activeLocation.lon }}
+                        now={nowLocal}
+                      />
+                    </div>
+                  )}
+                </div>
+              </Card>
+            )}
+          </section>
         </>
       )}
 

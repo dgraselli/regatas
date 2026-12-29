@@ -3,6 +3,7 @@
 import type { CarpStatus } from '@/lib/services/carp';
 import { CARP_STATIONS } from '@/lib/services/carp';
 import { Card } from '@/components/ui/Card';
+import { WindArrow } from '@/components/common/WindArrow';
 import { ageLabel, compass } from '@/lib/format';
 
 /**
@@ -44,9 +45,9 @@ export function CarpObservation({
   const where = CARP_STATIONS.find((s) => s.key === station)?.where ?? '';
 
   return (
-    <Card className="p-4">
+    <Card className="p-4 h-full">
       <div className="flex items-center justify-between gap-2">
-        <div className="text-xs font-medium text-slate-500">🌊 Observado ahora · CARP</div>
+        <div className="text-xs font-medium text-slate-500">🌊 Viento y marea · CARP</div>
         <select
           aria-label="Estación de la CARP"
           value={station}
@@ -68,9 +69,12 @@ export function CarpObservation({
             <span className="text-sm text-slate-500">ráfaga {wind.gustKt.toFixed(1)} kt</span>
           )}
           {wind.dirDeg != null && (
-            <span className="rounded bg-sky-50 px-1.5 py-0.5 text-xs font-medium text-sky-700">
-              {Math.round(wind.dirDeg)}° {compass(wind.dirDeg)}
-            </span>
+            <>
+              <WindArrow deg={wind.dirDeg} showLabel={false} />
+              <span className="rounded bg-sky-50 px-1.5 py-0.5 text-xs font-medium text-sky-700">
+                {Math.round(wind.dirDeg)}° {compass(wind.dirDeg)}
+              </span>
+            </>
           )}
           <span className="text-xs text-slate-400">{ageLabel(wind.timeIso ?? undefined)}</span>
         </div>

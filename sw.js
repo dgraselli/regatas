@@ -8,12 +8,12 @@
      podía servir una respuesta de días atrás: React Query la tomaba como fresca y
      el filtro de días pasados del panel descartaba todo → panel en blanco.) */
 
-// CI reemplaza 37fb4030eebf2edcec6d003ba225a077827a22a6 con el SHA del commit (ver deploy.yml y
+// CI reemplaza fec52b23b200f1ee3c9042ebbf25a2a68903c0f0 con el SHA del commit (ver deploy.yml y
 // pr-preview.yml) después de `next build`. Sin esto el service worker es
 // byte-idéntico entre deploys que no tocan este archivo, así que el navegador
 // nunca detecta que hay una versión nueva para instalar. No se usa en ninguna
 // lógica de abajo: solo existe para que el contenido del archivo cambie.
-const BUILD = '37fb4030eebf2edcec6d003ba225a077827a22a6';
+const BUILD = 'fec52b23b200f1ee3c9042ebbf25a2a68903c0f0';
 
 const CACHE = 'regatas-v4';
 // Rutas relativas al scope del SW: en dev resuelven a la raíz; en GitHub Pages, a /regatas/.

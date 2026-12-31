@@ -1,0 +1,140 @@
+{
+  "capturedAt": "2026-12-31T17:08:43.051Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "La Plata",
+    "lat": -34.8399,
+    "lon": -57.9234
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-31",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 20,
+        "windDirDominant": 289,
+        "precipTotalMm": 0,
+        "visibilityMinM": 41900
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~4 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 23,
+        "windDirDominant": 318,
+        "precipTotalMm": 0,
+        "visibilityMinM": 45840
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 22,
+        "windDirDominant": 60,
+        "precipTotalMm": 0,
+        "visibilityMinM": 41860
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 18,
+        "windDirDominant": 45,
+        "precipTotalMm": 0,
+        "visibilityMinM": 45800
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~6 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 6,
+        "gustPeakKt": 24,
+        "windDirDominant": 70,
+        "precipTotalMm": 0,
+        "visibilityMinM": 43140
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (25 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 25,
+        "windDirDominant": 74,
+        "precipTotalMm": 0,
+        "visibilityMinM": 36100
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 23,
+        "windDirDominant": 57,
+        "precipTotalMm": 0,
+        "visibilityMinM": 43060
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-31T00:00",
+      "endsAt": "2026-12-31T19:00",
+      "durationH": 20,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-31",
+          "hours": 20,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 5,
+      "source": "nivel",
+      "peakLevelM": 1.04
+    }
+  ],
+  "fog": []
+}

@@ -1,0 +1,181 @@
+{
+  "capturedAt": "2026-12-31T17:08:44.329Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "San Fernando",
+    "lat": -34.433,
+    "lon": -58.55
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2026-12-31",
+      "level": "rojo",
+      "reasons": [
+        "sudestada sev 3"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 18,
+        "windDirDominant": 285,
+        "precipTotalMm": 0,
+        "visibilityMinM": 38000
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~4 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 4,
+        "gustPeakKt": 17,
+        "windDirDominant": 47,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42440
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (25 kt)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 25,
+        "windDirDominant": 89,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42360
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 18,
+        "windDirDominant": 74,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42340
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 24,
+        "windDirDominant": 94,
+        "precipTotalMm": 0,
+        "visibilityMinM": 43620
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "level": "amarillo",
+      "reasons": [
+        "Ráfagas marcadas (26 kt)",
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 26,
+        "windDirDominant": 99,
+        "precipTotalMm": 0,
+        "visibilityMinM": 36540
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~7 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 7,
+        "gustPeakKt": 22,
+        "windDirDominant": 80,
+        "precipTotalMm": 0,
+        "visibilityMinM": 39040
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2026-12-31T00:00",
+      "endsAt": "2026-12-31T20:00",
+      "durationH": 21,
+      "severity": 3,
+      "days": [
+        {
+          "date": "2026-12-31",
+          "hours": 21,
+          "severity": 3
+        }
+      ],
+      "avgWindKt": 4,
+      "source": "nivel",
+      "peakLevelM": 1.19
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2027-01-01T21:00",
+      "endsAt": "2027-01-02T16:00",
+      "durationH": 20,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2027-01-02",
+          "hours": 17,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 8,
+      "source": "nivel",
+      "peakLevelM": 0.62
+    },
+    {
+      "type": "sudestada",
+      "startsAt": "2027-01-04T15:00",
+      "endsAt": "2027-01-05T17:00",
+      "durationH": 27,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2027-01-04",
+          "hours": 9,
+          "severity": 2
+        },
+        {
+          "date": "2027-01-05",
+          "hours": 18,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 9,
+      "source": "nivel",
+      "peakLevelM": 0.66
+    }
+  ],
+  "fog": []
+}

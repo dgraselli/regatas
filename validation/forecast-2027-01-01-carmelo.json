@@ -1,0 +1,148 @@
+{
+  "capturedAt": "2027-01-01T17:20:18.596Z",
+  "source": "open-meteo-forecast",
+  "location": {
+    "name": "Carmelo",
+    "lat": -33.997,
+    "lon": -58.293
+  },
+  "thresholds": {
+    "idealWindMin": 6,
+    "strongWind": 22,
+    "dangerWind": 28,
+    "gustYellow": 25,
+    "gustRed": 33,
+    "rainYellow": 2,
+    "rainRed": 12,
+    "fogYellowM": 4000,
+    "fogRedM": 1000
+  },
+  "days": [
+    {
+      "date": "2027-01-01",
+      "level": "verde",
+      "reasons": [
+        "Buenas condiciones (~8 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 8,
+        "gustPeakKt": 13,
+        "windDirDominant": 154,
+        "precipTotalMm": 0,
+        "visibilityMinM": 38000
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "level": "amarillo",
+      "reasons": [
+        "sudestada sev 2"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 12,
+        "windDirDominant": 105,
+        "precipTotalMm": 0,
+        "visibilityMinM": 42440
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 10,
+        "windDirDominant": 57,
+        "precipTotalMm": 0,
+        "visibilityMinM": 37900
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 15,
+        "windDirDominant": 99,
+        "precipTotalMm": 1.9,
+        "visibilityMinM": 4620
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "level": "amarillo",
+      "reasons": [
+        "Algo de lluvia (2.7 mm)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 17,
+        "windDirDominant": 128,
+        "precipTotalMm": 2.7,
+        "visibilityMinM": 3200
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 11,
+        "windDirDominant": 92,
+        "precipTotalMm": 0.6,
+        "visibilityMinM": 11260
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "level": "poco-viento",
+      "reasons": [
+        "Poco viento (~5 kt)"
+      ],
+      "metrics": {
+        "windMedianKt": 5,
+        "gustPeakKt": 12,
+        "windDirDominant": 283,
+        "precipTotalMm": 1.2,
+        "visibilityMinM": 29860
+      }
+    }
+  ],
+  "surge": [
+    {
+      "type": "sudestada",
+      "startsAt": "2027-01-01T21:00",
+      "endsAt": "2027-01-02T18:00",
+      "durationH": 22,
+      "severity": 2,
+      "days": [
+        {
+          "date": "2027-01-02",
+          "hours": 19,
+          "severity": 2
+        }
+      ],
+      "avgWindKt": 6,
+      "source": "nivel",
+      "peakLevelM": 0.65
+    }
+  ],
+  "fog": [
+    {
+      "startsAt": "2027-01-05T12:00",
+      "endsAt": "2027-01-05T12:00",
+      "durationH": 1,
+      "severity": 1,
+      "minVisibilityM": 3200
+    }
+  ]
+}
